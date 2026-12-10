@@ -114,7 +114,7 @@ The calendar starts on Monday **22 Jun 2026**, the week `mt-dataset` was started
 | [LLM Prompt Patterns](https://dl.acm.org/doi/10.5555/3721041.3721046) | A catalog of prompt patterns for enhancing prompt engineering with ChatGPT |
 | [LogRESP-Agent](https://doi.org/10.3390/app15137237) | Agentic approach to log-based anomaly detection and response |
 | [LLM-LADE](https://doi.org/10.1016/j.knosys.2025.114064) | LLM-based log anomaly detection and explanation |
-| [LogLLM](https://arxiv.org/abs/2405.14328) | Log anomaly detection using Llama and BERT |
+| [LogLLM](https://ieeexplore.ieee.org/document/11720227) | Log anomaly detection using Llama and BERT |
 
 ### 🗂️ Datasets
 | Resource | Description |
@@ -136,4 +136,3 @@ The calendar starts on Monday **22 Jun 2026**, the week `mt-dataset` was started
 | [Evaluation runs](mt-agent/eval_runs) | Per-sequence agent outputs and judge runs |
 | [Production judge report](mt-dataset/docs/production_judge_report.md) | Judge verdicts for the 6000 production explanations |
 | [Judge grid search](mt-dataset/docs/llm_judge_grid_search_run1.md) | Search for the judge configuration and prompt |
-| [Prototype v1 results](agentic_ai/prototype/v1) | Benchmark results of the first prototype, one folder per dataset |
