@@ -1,0 +1,44 @@
+{
+  "root_id": "86ba8ddac0760151",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.1@mimo-2.6-flash",
+  "windows": 300,
+  "levels": 6,
+  "parents": 150,
+  "leaf": {
+    "accuracy": 0.9967,
+    "abnormal_recall": 1.0,
+    "abnormal_precision": 0.9934,
+    "confusion": {
+      "tp": 151,
+      "fp": 1,
+      "fn": 0,
+      "tn": 148
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 152,
+    "predicted_abnormal_leaves": 152,
+    "gold_abnormal": 151,
+    "explanation_chars": 614
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "overclaiming_parents": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 609,
+    "2": 656,
+    "3": 710,
+    "4": 715,
+    "5": 760,
+    "6": 614
+  },
+  "top_explanation": "152 of 300 sequences are abnormal, driven mainly by execution-stopping RAS KERNEL FATAL faults and rts panics, severed ciod/CioStream socket links, and repeated Lustre mount failures, with other connection and hardware faults among the rest. Child 1 holds 116 of the abnormal sequences and child 2 holds 36, and the kernel-fatal, severed-link and mount-fault types recur in both children with no ordering evidence that any fault starts, spreads or stops. These sequences report real panics, lost connections and hardware faults that the routine INFO, corrected-error and status lines around them do not cancel out.",
+  "dataset": "bgl",
+  "scope": "sample=300",
+  "fan_in": 3,
+  "created_at": "2026-12-01T17:34:46+00:00"
+}

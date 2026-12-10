@@ -1,0 +1,26 @@
+2026-12-01T19:16:09+00:00  hdfs/dev: scope=sample=300 fan_in=3 agent=agent-v1.2@mimo-2.6-flash summarizer=summary-v1.1@mimo-2.6-flash
+2026-12-01T19:16:09+00:00  plan: 300 windows (300 cached, 0 to judge), 150 parents (150 to summarize): at least 150 LLM calls
+2026-12-01T19:16:09+00:00  progress 0% (0/150 calls, 0s elapsed)
+2026-12-01T19:16:09+00:00  building the tree over 300 windows, 3 children per parent
+2026-12-01T19:16:17+00:00  progress 5% (8/150 calls, 8s elapsed, eta ~2m24s)
+2026-12-01T19:16:21+00:00  progress 10% (15/150 calls, 12s elapsed, eta ~1m48s)
+2026-12-01T19:16:24+00:00  progress 15% (23/150 calls, 15s elapsed, eta ~1m25s)
+2026-12-01T19:16:28+00:00  progress 20% (30/150 calls, 18s elapsed, eta ~1m14s)
+2026-12-01T19:16:32+00:00  progress 25% (38/150 calls, 22s elapsed, eta ~1m06s)
+2026-12-01T19:16:35+00:00  progress 30% (45/150 calls, 26s elapsed, eta ~1m00s)
+2026-12-01T19:16:39+00:00  progress 35% (53/150 calls, 30s elapsed, eta ~55s)
+2026-12-01T19:16:43+00:00  progress 40% (60/150 calls, 33s elapsed, eta ~50s)
+2026-12-01T19:16:46+00:00  progress 45% (68/150 calls, 37s elapsed, eta ~44s)
+2026-12-01T19:16:49+00:00  progress 50% (75/150 calls, 40s elapsed, eta ~40s)
+2026-12-01T19:16:54+00:00  progress 55% (83/150 calls, 45s elapsed, eta ~36s)
+2026-12-01T19:16:58+00:00  progress 60% (90/150 calls, 48s elapsed, eta ~32s)
+2026-12-01T19:17:01+00:00  progress 65% (98/150 calls, 52s elapsed, eta ~27s)
+2026-12-01T19:17:11+00:00  progress 70% (105/150 calls, 1m02s elapsed, eta ~26s)
+2026-12-01T19:17:20+00:00  progress 75% (113/150 calls, 1m10s elapsed, eta ~23s)
+2026-12-01T19:17:25+00:00  progress 80% (120/150 calls, 1m16s elapsed, eta ~19s)
+2026-12-01T19:17:34+00:00  progress 85% (128/150 calls, 1m24s elapsed, eta ~14s)
+2026-12-01T19:17:44+00:00  progress 90% (135/150 calls, 1m34s elapsed, eta ~10s)
+2026-12-01T19:17:50+00:00  progress 95% (143/150 calls, 1m41s elapsed, eta ~4s)
+2026-12-01T19:18:03+00:00  progress 100% (150/150 calls, 1m53s elapsed, eta ~0s)
+2026-12-01T19:18:03+00:00  done: 300 windows (157 abnormal), 150 new parents, top 13af3d5aa2e04af7 ABNORMAL, db sqlite:///eval_runs/tree/scale.db
+check hdfs sample=300 fan_in=3: 300 windows, 6 levels, leaf accuracy 0.9767, abnormal 157 in the tree vs 150 gold, top ABNORMAL, 0 problems (0 contradictions, 0 count mismatches, 0 stubs, 0 overclaims)

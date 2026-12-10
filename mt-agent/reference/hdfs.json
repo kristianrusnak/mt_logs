@@ -1,0 +1,362 @@
+{
+  "dataset": "hdfs",
+  "line_basis": "the window's label (no per-line labels)",
+  "lines": { "abnormal": 177429, "normal": 7590630 },
+  "pool": {
+    "fraction": 0.7,
+    "reserved": { "abnormal": 4718, "normal": 167533 },
+    "seed": 0,
+    "used_or_eval": { "abnormal": 1035, "normal": 1035 },
+    "windows_read": 575061
+  },
+  "templates": {
+    "<*> Served block <*> to <*>": {
+      "hist": [
+        {
+          "1": 47782,
+          "10": 25,
+          "2": 4080,
+          "20": 27,
+          "3": 2425,
+          "4": 16529,
+          "5": 14,
+          "6": 10231,
+          "7": 901,
+          "8": 10630,
+          "9": 51
+        },
+        {
+          "1": 998,
+          "10": 2,
+          "2": 113,
+          "3": 79,
+          "4": 450,
+          "5": 1,
+          "6": 273,
+          "7": 24,
+          "8": 166,
+          "9": 1
+        }
+      ],
+      "lines": [288326, 6429],
+      "windows": [92695, 2107]
+    },
+    "<*> Starting thread to transfer block <*> to <*>, <*>": {
+      "hist": [{ "1": 4, "3": 9, "4": 2, "5": 1 }, { "1": 28 }],
+      "lines": [44, 28],
+      "windows": [16, 28]
+    },
+    "<*>:Exception writing block <*> to mirror <*>": {
+      "hist": [{}, { "1": 4, "2": 3 }],
+      "lines": [0, 10],
+      "windows": [0, 7]
+    },
+    "<*>:Failed to transfer <*> to <*> got java.io.IOException: Connection reset by peer": {
+      "hist": [{}, { "1": 8 }],
+      "lines": [0, 8],
+      "windows": [0, 8]
+    },
+    "<*>:Got exception while serving <*> to <*>:": {
+      "hist": [
+        {
+          "1": 4062,
+          "15": 2606,
+          "16": 13,
+          "17": 7,
+          "18": 8,
+          "19": 10,
+          "2": 58331,
+          "20": 30,
+          "3": 10566,
+          "4": 11569,
+          "5": 102,
+          "6": 28,
+          "7": 13
+        },
+        {
+          "1": 109,
+          "15": 38,
+          "2": 1216,
+          "3": 295,
+          "4": 198,
+          "5": 6,
+          "6": 6,
+          "7": 1
+        }
+      ],
+      "lines": [239910, 4861],
+      "windows": [87345, 1869]
+    },
+    "<*>:Transmitted block <*> to <*>": {
+      "hist": [
+        { "1": 967, "3": 225, "4": 10, "5": 2 },
+        { "1": 1569, "2": 507, "3": 3, "4": 2, "5": 4 }
+      ],
+      "lines": [1692, 2620],
+      "windows": [1204, 2085]
+    },
+    "Adding an already existing block <*>": {
+      "hist": [{}, { "2": 3 }],
+      "lines": [0, 6],
+      "windows": [0, 3]
+    },
+    "BLOCK* NameSystem.addStoredBlock: addStoredBlock request received for <*> on <*> size <*> But it does not belong to any file.": {
+      "hist": [{ "1": 8 }, { "1": 775, "3": 7 }],
+      "lines": [8, 796],
+      "windows": [8, 782]
+    },
+    "BLOCK* NameSystem.addStoredBlock: blockMap updated: <*> is added to <*> size <*>": {
+      "hist": [
+        {
+          "10": 8,
+          "11": 3,
+          "12": 1,
+          "3": 388443,
+          "4": 182,
+          "5": 792,
+          "6": 1,
+          "9": 225
+        },
+        {
+          "10": 2,
+          "11": 1,
+          "13": 3,
+          "3": 3878,
+          "4": 1754,
+          "5": 579,
+          "6": 38,
+          "7": 470,
+          "8": 7,
+          "9": 1
+        }
+      ],
+      "lines": [1172173, 25198],
+      "windows": [389655, 6733]
+    },
+    "BLOCK* NameSystem.allocateBlock: <*> <*>": {
+      "hist": [{ "1": 389655 }, { "1": 11085 }],
+      "lines": [389655, 11085],
+      "windows": [389655, 11085]
+    },
+    "BLOCK* NameSystem.delete: <*> is added to invalidSet of <*>": {
+      "hist": [
+        { "10": 11, "3": 317251, "4": 37, "5": 4, "9": 1 },
+        { "3": 5962, "4": 570, "5": 1 }
+      ],
+      "lines": [952040, 20171],
+      "windows": [317304, 6533]
+    },
+    "BLOCK* Removing block <*> from neededReplications as it does not belong to any file.": {
+      "hist": [{}, { "1": 1 }],
+      "lines": [0, 1],
+      "windows": [0, 1]
+    },
+    "BLOCK* ask <*> to replicate <*> to datanode(s) <*>": {
+      "hist": [
+        { "1": 968, "3": 225, "4": 10, "5": 2 },
+        { "1": 1570, "2": 516, "3": 11, "4": 2, "5": 4 }
+      ],
+      "lines": [1693, 2663],
+      "windows": [1205, 2103]
+    },
+    "Changing block file offset of block <*> from <*> to <*> meta file offset to <*>": {
+      "hist": [{}, { "1": 3, "2": 11 }],
+      "lines": [0, 25],
+      "windows": [0, 14]
+    },
+    "Deleting block <*> file <*>": {
+      "hist": [
+        {
+          "1": 846,
+          "10": 8,
+          "11": 2,
+          "12": 1,
+          "3": 317454,
+          "4": 59,
+          "5": 4,
+          "9": 1
+        },
+        { "1": 9, "2": 10, "3": 4487, "4": 1539, "5": 518, "6": 1, "8": 1 }
+      ],
+      "lines": [953587, 22250],
+      "windows": [318375, 6565]
+    },
+    "Exception in receiveBlock for block <*> java.io.EOFException": {
+      "hist": [{}, { "1": 13, "2": 4, "3": 1 }],
+      "lines": [0, 24],
+      "windows": [0, 18]
+    },
+    "Exception in receiveBlock for block <*> java.io.IOException: Broken pipe": {
+      "hist": [{}, { "1": 1 }],
+      "lines": [0, 1],
+      "windows": [0, 1]
+    },
+    "Exception in receiveBlock for block <*> java.io.IOException: Connection reset by peer": {
+      "hist": [{}, { "1": 21, "2": 6 }],
+      "lines": [0, 33],
+      "windows": [0, 27]
+    },
+    "Exception in receiveBlock for block <*> java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected local=<*> remote=<*>]. <*> millis timeout left.": {
+      "hist": [{}, { "1": 3 }],
+      "lines": [0, 3],
+      "windows": [0, 3]
+    },
+    "Exception in receiveBlock for block <*> java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for write. ch : java.nio.channels.SocketChannel[connected local=<*> remote=<*>]": {
+      "hist": [{}, { "1": 2 }],
+      "lines": [0, 2],
+      "windows": [0, 2]
+    },
+    "PacketResponder <*> <*> Exception java.io.EOFException": {
+      "hist": [{}, { "1": 14 }],
+      "lines": [0, 14],
+      "windows": [0, 14]
+    },
+    "PacketResponder <*> <*> Exception java.io.IOException: Broken pipe": {
+      "hist": [{}, { "1": 3 }],
+      "lines": [0, 3],
+      "windows": [0, 3]
+    },
+    "PacketResponder <*> <*> Exception java.io.IOException: Connection reset by peer": {
+      "hist": [{}, { "1": 6 }],
+      "lines": [0, 6],
+      "windows": [0, 6]
+    },
+    "PacketResponder <*> <*> Exception java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[closed]. <*> millis timeout left.": {
+      "hist": [{}, { "1": 1 }],
+      "lines": [0, 1],
+      "windows": [0, 1]
+    },
+    "PacketResponder <*> <*> Exception java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected local=<*> remote=<*>]. <*> millis timeout left.": {
+      "hist": [{}, { "1": 6, "2": 4 }],
+      "lines": [0, 14],
+      "windows": [0, 10]
+    },
+    "PacketResponder <*> <*> Exception java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for read. ch : java.nio.channels.SocketChannel[connected local=<*> remote=<*>]": {
+      "hist": [{}, { "1": 7 }],
+      "lines": [0, 7],
+      "windows": [0, 7]
+    },
+    "PacketResponder <*> <*> Exception java.nio.channels.ClosedByInterruptException": {
+      "hist": [{}, { "1": 4 }],
+      "lines": [0, 4],
+      "windows": [0, 4]
+    },
+    "PacketResponder <*> for block <*> terminating": {
+      "hist": [{ "3": 389655 }, { "1": 9, "2": 8, "3": 6720, "5": 13, "6": 1 }],
+      "lines": [1168965, 20256],
+      "windows": [389655, 6751]
+    },
+    "PendingReplicationMonitor timed out block <*>": {
+      "hist": [{}, { "1": 29, "2": 1 }],
+      "lines": [0, 31],
+      "windows": [0, 30]
+    },
+    "Received block <*> of size <*> from <*>": {
+      "hist": [{ "3": 389655 }, { "1": 3, "2": 10, "3": 6720 }],
+      "lines": [1168965, 20183],
+      "windows": [389655, 6733]
+    },
+    "Received block <*> src: <*> dest: <*> of size <*>": {
+      "hist": [
+        { "1": 963, "2": 4, "3": 224, "4": 1, "6": 1, "7": 8, "8": 2, "9": 1 },
+        { "1": 1542, "2": 534, "3": 2, "4": 3, "5": 4 }
+      ],
+      "lines": [1734, 2648],
+      "windows": [1204, 2085]
+    },
+    "Receiving block <*> src: <*> dest: <*>": {
+      "hist": [
+        {
+          "10": 8,
+          "11": 1,
+          "12": 2,
+          "3": 388451,
+          "4": 963,
+          "5": 4,
+          "6": 224,
+          "7": 1,
+          "9": 1
+        },
+        {
+          "1": 2090,
+          "2": 2253,
+          "3": 4647,
+          "4": 1545,
+          "5": 527,
+          "6": 7,
+          "7": 10,
+          "8": 6
+        }
+      ],
+      "lines": [1170700, 29512],
+      "windows": [389655, 11085]
+    },
+    "Receiving empty packet for block <*>": {
+      "hist": [{}, { "3": 298 }],
+      "lines": [0, 894],
+      "windows": [0, 298]
+    },
+    "Reopen Block <*>": {
+      "hist": [{}, { "1": 1, "2": 1 }],
+      "lines": [0, 3],
+      "windows": [0, 2]
+    },
+    "Unexpected error trying to delete block <*>. BlockInfo not found in volumeMap.": {
+      "hist": [
+        { "1": 147, "2": 3 },
+        { "1": 3167, "2": 117, "3": 2 }
+      ],
+      "lines": [153, 3407],
+      "windows": [150, 3286]
+    },
+    "Verification succeeded for <*>": {
+      "hist": [
+        { "1": 38998, "2": 8764, "3": 8133, "4": 15 },
+        { "1": 791, "2": 236, "3": 214, "4": 1 }
+      ],
+      "lines": [80985, 1909],
+      "windows": [55910, 1242]
+    },
+    "writeBlock <*> received exception java.io.EOFException": {
+      "hist": [{}, { "1": 12, "2": 4, "3": 1 }],
+      "lines": [0, 23],
+      "windows": [0, 17]
+    },
+    "writeBlock <*> received exception java.io.IOException: Block <*> is valid, and cannot be written to.": {
+      "hist": [{}, { "1": 8 }],
+      "lines": [0, 8],
+      "windows": [0, 8]
+    },
+    "writeBlock <*> received exception java.io.IOException: Broken pipe": {
+      "hist": [{}, { "1": 2 }],
+      "lines": [0, 2],
+      "windows": [0, 2]
+    },
+    "writeBlock <*> received exception java.io.IOException: Connection reset by peer": {
+      "hist": [{}, { "1": 21, "2": 6 }],
+      "lines": [0, 33],
+      "windows": [0, 27]
+    },
+    "writeBlock <*> received exception java.io.IOException: Could not read from stream": {
+      "hist": [{}, { "1": 2245 }],
+      "lines": [0, 2245],
+      "windows": [0, 2245]
+    },
+    "writeBlock <*> received exception java.io.IOException: Interrupted receiveBlock": {
+      "hist": [{}, { "1": 2 }],
+      "lines": [0, 2],
+      "windows": [0, 2]
+    },
+    "writeBlock <*> received exception java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected local=<*> remote=<*>]. <*> millis timeout left.": {
+      "hist": [{}, { "1": 2 }],
+      "lines": [0, 2],
+      "windows": [0, 2]
+    },
+    "writeBlock <*> received exception java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for <*> ch : java.nio.channels.SocketChannel[connected local=<*> remote=<*>]": {
+      "hist": [{}, { "1": 8 }],
+      "lines": [0, 8],
+      "windows": [0, 8]
+    }
+  },
+  "windows": { "abnormal": 11085, "normal": 389655 }
+}

@@ -1,0 +1,43 @@
+{
+  "root_id": "b3ce5c65c1b5d98e",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.1@mimo-2.6-flash",
+  "windows": 1000,
+  "levels": 5,
+  "parents": 251,
+  "leaf": {
+    "accuracy": 0.977,
+    "abnormal_recall": 0.996,
+    "abnormal_precision": 0.9595,
+    "confusion": {
+      "tp": 498,
+      "fp": 21,
+      "fn": 2,
+      "tn": 479
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 519,
+    "predicted_abnormal_leaves": 519,
+    "gold_abnormal": 500,
+    "explanation_chars": 714
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "overclaiming_parents": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 621,
+    "2": 652,
+    "3": 680,
+    "4": 726,
+    "5": 714
+  },
+  "top_explanation": "519 of 1000 sequences are abnormal, driven mainly by block re-replication requests with paired block transmissions and by \"BlockInfo not found in volumeMap\" deletion errors, with orphan addStoredBlock registrations, empty-packet writes and other connection and serving faults making up the rest. Child 1 holds 338 of the abnormal sequences and child 2 holds 181, and the re-replication and volumeMap deletion faults recur in several sub-children of both summaries rather than concentrating anywhere, with no timestamps available to trace any spread. These abnormal sequences report real replication, deletion and transfer faults that the routine allocate-store-serve-delete sequences around them do not cancel out.",
+  "dataset": "hdfs",
+  "scope": "sample=1000",
+  "fan_in": 5,
+  "created_at": "2026-12-01T19:16:07+00:00"
+}

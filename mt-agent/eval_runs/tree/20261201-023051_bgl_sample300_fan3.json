@@ -1,0 +1,43 @@
+{
+  "root_id": "2c0439775f62d4a3",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.0@mimo-2.6-flash",
+  "windows": 300,
+  "levels": 6,
+  "parents": 150,
+  "leaf": {
+    "accuracy": 0.9967,
+    "abnormal_recall": 1.0,
+    "abnormal_precision": 0.9934,
+    "confusion": {
+      "tp": 151,
+      "fp": 1,
+      "fn": 0,
+      "tn": 148
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 152,
+    "predicted_abnormal_leaves": 152,
+    "gold_abnormal": 151,
+    "explanation_chars": 1121
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 799,
+    "2": 991,
+    "3": 1148,
+    "4": 1206,
+    "5": 1062,
+    "6": 1121
+  },
+  "top_explanation": "The run shows genuine unrecovered system faults throughout: uncorrected RAS kernel FATAL hardware errors, machine checks, severed ciod/CioStream links, rts panics, kernel terminations, and Lustre mount failures, spanning all 300 sequences. Both children are abnormal \u2014 child 1 summarizes 243 sequences with 116 abnormal, covering FATAL TLB and storage interrupts, severance storms, unresolved Lustre mount failures, Ido packet timeouts and repeated rts panics, while child 2 summarizes the remaining 57 sequences with 36 abnormal, reporting fifteen severed-link errors, twelve lost CioStream connections, sixteen then fourteen Lustre mount failures, and four \"rts panic! - stopping execution\" FATAL lines \u2014 so the same classes of connectivity-loss and hardware-fault problems repeat and spread across the entire run rather than stopping. For the opposite verdict to fit, every flagged FATAL, machine check, severance, panic, termination and mount-failure entry in both children would have to be absent or reduced to the benign corrected, INFO-level, zero-counter and register-dump material that the normal sequences show.",
+  "dataset": "bgl",
+  "scope": "sample=300",
+  "fan_in": 3,
+  "created_at": "2026-12-01T02:46:01+00:00"
+}

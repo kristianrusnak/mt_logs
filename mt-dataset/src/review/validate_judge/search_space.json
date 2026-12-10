@@ -1,0 +1,18 @@
+{
+  "modes": [
+    {"model": "deepseek-v4.1-flash", "prompt_id": "deepseek", "efforts": ["none", "low", "medium"]},
+    {"model": "minimax-m2.5", "prompt_id": "minimax", "efforts": ["none"]},
+    {"model": "glm-5.3-flash", "prompt_id": "glm", "efforts": ["none", "low", "medium"]},
+    {"model": "qwen3.8-27b", "prompt_id": "qwen27b", "efforts": ["none", "low", "medium"]},
+    {"model": "qwen3.8-flash-next", "prompt_id": "qwen_next", "efforts": ["none", "low", "medium"]},
+    {"model": "laguna-s-2.1", "prompt_id": "laguna", "efforts": ["none", "low", "medium"]},
+    {"model": "mimo-2.6-flash", "prompt_id": "deepseek_v2", "efforts": ["high"]},
+    {"model": "deepseek-v4.1-flash", "prompt_id": "deepseek_v2", "efforts": ["high"]},
+    {"model": "deepseek-v4.1-flash", "prompt_id": "deepseek_v3", "efforts": ["high"]},
+    {"model": "deepseek-v4.1-flash", "prompt_id": "deepseek_v4", "efforts": ["high"]},
+    {"model": "deepseek-v4.1-flash", "prompt_id": "deepseek_v5", "efforts": ["high"]},
+    {"model": "deepseek-v4.1-flash", "prompt_id": "deepseek_v6", "efforts": ["high"]},
+    {"model": "deepseek-v4.1-flash", "prompt_id": "deepseek_v7", "efforts": ["high"]}
+  ],
+  "temperature": {"min": 0.25, "max": 0.5, "step": 0.25}
+}

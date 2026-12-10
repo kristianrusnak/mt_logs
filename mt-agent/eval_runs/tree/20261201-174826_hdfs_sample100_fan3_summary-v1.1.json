@@ -1,0 +1,43 @@
+{
+  "root_id": "2164d9d0de2ce00b",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.1@mimo-2.6-flash",
+  "windows": 100,
+  "levels": 5,
+  "parents": 50,
+  "leaf": {
+    "accuracy": 0.96,
+    "abnormal_recall": 1.0,
+    "abnormal_precision": 0.9273,
+    "confusion": {
+      "tp": 51,
+      "fp": 4,
+      "fn": 0,
+      "tn": 45
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 55,
+    "predicted_abnormal_leaves": 55,
+    "gold_abnormal": 51,
+    "explanation_chars": 741
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "overclaiming_parents": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 603,
+    "2": 632,
+    "3": 671,
+    "4": 680,
+    "5": 741
+  },
+  "top_explanation": "55 of 100 sequences are abnormal, driven mainly by block re-replication pushing blocks to extra datanodes, block deletions failing because BlockInfo is missing from the volumeMap, and write-path faults such as empty packets and connection resets, with other connection and hardware-style events making up the rest. Child 1 holds 45 of the abnormal sequences and child 2 holds 10, while child 2's remaining sequences include a normal one; the volumeMap deletion fault and the re-replication pattern both recur across the two children rather than sitting in one place. The abnormal sequences report real block-integrity, replication and connection faults that the routine allocate-receive-verify-delete traffic around them does not cancel out.",
+  "dataset": "hdfs",
+  "scope": "sample=100",
+  "fan_in": 3,
+  "created_at": "2026-12-01T19:18:17+00:00"
+}

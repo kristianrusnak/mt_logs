@@ -1,0 +1,43 @@
+{
+  "root_id": "f0c13d864e2cfa83",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.1@mimo-2.6-flash",
+  "windows": 1000,
+  "levels": 5,
+  "parents": 251,
+  "leaf": {
+    "accuracy": 0.999,
+    "abnormal_recall": 1.0,
+    "abnormal_precision": 0.9928,
+    "confusion": {
+      "tp": 138,
+      "fp": 1,
+      "fn": 0,
+      "tn": 861
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 139,
+    "predicted_abnormal_leaves": 139,
+    "gold_abnormal": 138,
+    "explanation_chars": 655
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "overclaiming_parents": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 639,
+    "2": 617,
+    "3": 641,
+    "4": 670,
+    "5": 655
+  },
+  "top_explanation": "139 of 1000 sequences are abnormal, driven mainly by EXT3 journal aborts forcing read-only remounts, offline SCSI devices rejecting I/O, and critical DIMM/ECC memory errors, with other hardware and connection faults accounting for the rest. The first child holds 83 of the abnormal sequences and the second holds 56, and the journal-abort and SCSI I/O faults recur across both children's inner sequences, with no ordering evidence that any of them spreads or stops. These abnormal sequences report real storage, memory and device faults that the routine cron, ntpd, ssh, InfiniBand and boot traffic in the surrounding normal sequences does not cancel out.",
+  "dataset": "thunderbird",
+  "scope": "sample=1000",
+  "fan_in": 5,
+  "created_at": "2026-12-01T18:25:10+00:00"
+}

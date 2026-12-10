@@ -1,0 +1,42 @@
+{
+  "root_id": "ff621566484c61ff",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.0@mimo-2.6-flash",
+  "windows": 100,
+  "levels": 5,
+  "parents": 50,
+  "leaf": {
+    "accuracy": 1.0,
+    "abnormal_recall": 1.0,
+    "abnormal_precision": 1.0,
+    "confusion": {
+      "tp": 49,
+      "fp": 0,
+      "fn": 0,
+      "tn": 51
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 49,
+    "predicted_abnormal_leaves": 49,
+    "gold_abnormal": 49,
+    "explanation_chars": 1431
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 805,
+    "2": 952,
+    "3": 1160,
+    "4": 1248,
+    "5": 1431
+  },
+  "top_explanation": "The run is abnormal because it contains genuine unrecovered hardware and software faults across all 100 sequences: RAS kernel FATAL data TLB and data storage interrupts, machine checks with parity and uncorrectable memory errors, kernel terminations, rts panics, severed ciod/CioStream links and socket resets, Lustre mount failures, and power-good and temperature problems, all interleaved with routine INFO-level and corrected entries. Child 1 covers 81 sequences with 40 abnormal, reporting the FATAL TLB error, kernel terminations with connection resets, machine checks, severed-link bursts, panics, nineteen Lustre mount failures, power-good deactivations and temperature over-limits, while child 2 covers the remaining 19 sequences with 9 abnormal, reporting recurring hardware fault lines, nine \"Connection reset by peer\" failures, a non-zero DDR machine check with an uncorrectable error count of 1, and eleven \"rts panic! - stopping execution\" lines \u2014 so the same connectivity-loss and hardware-fault problems repeat and spread through both halves of the run rather than stopping, giving 49 abnormal sequences overall. For the opposite verdict, every flagged FATAL, machine check, severed-link, socket-reset, panic, termination and mount-failure entry in both children would have to be absent or reduced to the benign, detected-and-corrected, INFO-level or zero-valued-counter entries that their normal sequences describe.",
+  "dataset": "bgl",
+  "scope": "sample=100",
+  "fan_in": 3,
+  "created_at": "2026-12-01T02:46:11+00:00"
+}

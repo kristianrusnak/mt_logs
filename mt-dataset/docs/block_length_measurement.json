@@ -1,0 +1,37 @@
+{
+  "hdfs": {
+    "all": {
+      "n": 575061,
+      "min": 2,
+      "median": 19,
+      "mean": 19.42,
+      "p95": 28,
+      "p99": 32,
+      "max": 297,
+      "total_lines": 11167740,
+      "over_100_lines": 44
+    },
+    "normal": {
+      "n": 558223,
+      "min": 13,
+      "median": 19,
+      "mean": 19.5,
+      "p95": 28,
+      "p99": 32,
+      "max": 297,
+      "total_lines": 10884910,
+      "over_100_lines": 40
+    },
+    "anomaly": {
+      "n": 16838,
+      "min": 2,
+      "median": 20,
+      "mean": 16.8,
+      "p95": 36,
+      "p99": 40,
+      "max": 284,
+      "total_lines": 282830,
+      "over_100_lines": 4
+    }
+  }
+}

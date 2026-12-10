@@ -1,0 +1,3883 @@
+{
+  "dataset": "bgl",
+  "line_basis": "the line's own tag",
+  "lines": { "abnormal": 224526, "normal": 2994954 },
+  "pool": {
+    "fraction": 0.7,
+    "reserved": { "abnormal": 5376, "normal": 63133 },
+    "seed": 0,
+    "used_or_eval": { "abnormal": 1040, "normal": 1040 },
+    "windows_read": 231563
+  },
+  "templates": {
+    "<*> L3 <*> error(s) (dcr <*>) detected and corrected": {
+      "hist": [
+        {
+          "1": 597,
+          "10": 8,
+          "11": 1,
+          "12": 2,
+          "15": 1,
+          "2": 543,
+          "20": 1,
+          "3": 91,
+          "4": 141,
+          "5": 27,
+          "6": 42,
+          "7": 15,
+          "8": 9,
+          "9": 11
+        },
+        { "1": 26, "2": 21, "3": 5, "4": 2, "5": 1 }
+      ],
+      "lines": [3429, 0],
+      "windows": [1489, 55]
+    },
+    "<*> L3 <*> error(s) (dcr <*>) detected and corrected over <*> seconds": {
+      "hist": [
+        {
+          "1": 150,
+          "10": 1,
+          "11": 2,
+          "12": 2,
+          "14": 1,
+          "2": 201,
+          "3": 26,
+          "4": 30,
+          "5": 7,
+          "6": 9,
+          "7": 1,
+          "8": 2,
+          "9": 2
+        },
+        { "1": 10, "2": 16, "3": 2, "4": 4, "6": 1 }
+      ],
+      "lines": [1020, 0],
+      "windows": [434, 33]
+    },
+    "<*> ddr error(s) detected and corrected on rank <*>, symbol <*> over <*> seconds": {
+      "hist": [
+        {
+          "1": 353,
+          "10": 140,
+          "11": 2,
+          "2": 262,
+          "3": 206,
+          "4": 147,
+          "5": 118,
+          "6": 87,
+          "7": 66,
+          "8": 100,
+          "9": 123
+        },
+        { "1": 45, "2": 19, "3": 10, "4": 6, "5": 4, "6": 5, "7": 4 }
+      ],
+      "lines": [7201, 0],
+      "windows": [1604, 93]
+    },
+    "<*> ddr errors(s) detected and corrected on rank <*>, symbol <*> bit <*>": {
+      "hist": [
+        {
+          "1": 943,
+          "10": 97,
+          "11": 81,
+          "12": 79,
+          "13": 66,
+          "14": 53,
+          "15": 64,
+          "16": 61,
+          "17": 62,
+          "18": 77,
+          "19": 69,
+          "2": 551,
+          "20": 44,
+          "3": 445,
+          "4": 428,
+          "5": 392,
+          "6": 311,
+          "7": 187,
+          "8": 116,
+          "9": 94
+        },
+        {
+          "1": 51,
+          "13": 2,
+          "14": 1,
+          "18": 1,
+          "2": 39,
+          "3": 22,
+          "4": 20,
+          "5": 11,
+          "6": 7,
+          "7": 5,
+          "8": 4,
+          "9": 1
+        }
+      ],
+      "lines": [23483, 0],
+      "windows": [4220, 164]
+    },
+    "<*> double-hummer alignment exceptions": {
+      "hist": [
+        {
+          "1": 5,
+          "10": 214,
+          "11": 19,
+          "12": 11,
+          "13": 14,
+          "14": 12,
+          "15": 7,
+          "16": 8,
+          "17": 10,
+          "18": 7,
+          "19": 31,
+          "2": 4,
+          "20": 9820,
+          "3": 2,
+          "4": 3,
+          "5": 3,
+          "6": 133,
+          "7": 251,
+          "8": 63,
+          "9": 276
+        },
+        { "16": 1, "8": 13, "9": 8 }
+      ],
+      "lines": [206130, 0],
+      "windows": [10893, 22]
+    },
+    "<*> floating point alignment exceptions": {
+      "hist": [
+        {
+          "1": 98,
+          "10": 270,
+          "11": 220,
+          "12": 135,
+          "13": 70,
+          "14": 122,
+          "15": 86,
+          "16": 145,
+          "17": 131,
+          "18": 211,
+          "19": 229,
+          "2": 97,
+          "20": 7977,
+          "3": 37,
+          "4": 60,
+          "5": 48,
+          "6": 89,
+          "7": 59,
+          "8": 109,
+          "9": 93
+        },
+        { "12": 1 }
+      ],
+      "lines": [186435, 0],
+      "windows": [10286, 1]
+    },
+    "<*> microseconds spent in the rbs signal handler during <*> calls. <*> microseconds was the maximum time for a single instance of a correctable ddr.": {
+      "hist": [
+        {
+          "1": 2,
+          "10": 3221,
+          "11": 1721,
+          "12": 764,
+          "13": 298,
+          "14": 100,
+          "15": 25,
+          "16": 4,
+          "17": 1,
+          "2": 1,
+          "3": 2,
+          "4": 7,
+          "5": 33,
+          "6": 131,
+          "7": 365,
+          "8": 833,
+          "9": 1754
+        },
+        { "4": 1, "5": 1, "7": 1, "8": 2, "9": 3 }
+      ],
+      "lines": [92092, 0],
+      "windows": [9262, 8]
+    },
+    "<*> torus non-crc error(s) (dcr <*>) detected and corrected": {
+      "hist": [{ "1": 39, "2": 1 }, { "1": 1 }],
+      "lines": [42, 0],
+      "windows": [40, 1]
+    },
+    "<*> torus non-crc error(s) (dcr <*>) detected and corrected over <*> seconds": {
+      "hist": [{ "1": 1 }, {}],
+      "lines": [1, 0],
+      "windows": [1, 0]
+    },
+    "<*> torus processor sram injection error(s) (dcr <*>) detected and corrected over <*> seconds": {
+      "hist": [{ "1": 1 }, {}],
+      "lines": [1, 0],
+      "windows": [1, 0]
+    },
+    "<*> torus processor sram reception error(s) (dcr <*>) detected and corrected": {
+      "hist": [{ "1": 43, "2": 1 }, { "1": 2 }],
+      "lines": [47, 0],
+      "windows": [44, 2]
+    },
+    "<*> torus receiver <*> input pipe error(s) (dcr <*>) detected and corrected": {
+      "hist": [
+        {
+          "1": 802,
+          "10": 8,
+          "11": 6,
+          "12": 7,
+          "13": 8,
+          "14": 8,
+          "15": 3,
+          "16": 7,
+          "17": 7,
+          "18": 4,
+          "19": 13,
+          "2": 586,
+          "20": 82,
+          "3": 184,
+          "4": 148,
+          "5": 55,
+          "6": 78,
+          "7": 16,
+          "8": 16,
+          "9": 11
+        },
+        { "1": 27, "15": 1, "2": 11, "3": 9, "4": 3, "5": 2, "6": 4, "8": 3 }
+      ],
+      "lines": [7042, 0],
+      "windows": [2049, 60]
+    },
+    "<*> torus receiver <*> input pipe error(s) (dcr <*>) detected and corrected over <*> seconds": {
+      "hist": [
+        {
+          "1": 143,
+          "10": 34,
+          "11": 3,
+          "12": 5,
+          "13": 1,
+          "19": 1,
+          "2": 73,
+          "3": 79,
+          "4": 50,
+          "5": 38,
+          "6": 62,
+          "7": 16,
+          "8": 12,
+          "9": 15
+        },
+        {
+          "1": 12,
+          "2": 6,
+          "3": 3,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 3,
+          "8": 1,
+          "9": 3
+        }
+      ],
+      "lines": [2215, 0],
+      "windows": [532, 34]
+    },
+    "<*> torus receiver sram ecc error(s) (dcr <*>) detected and corrected": {
+      "hist": [{ "1": 4 }, {}],
+      "lines": [4, 0],
+      "windows": [4, 0]
+    },
+    "<*> torus receiver sram ecc error(s) (dcr <*>) detected and corrected over <*> seconds": {
+      "hist": [{ "1": 1 }, {}],
+      "lines": [1, 0],
+      "windows": [1, 0]
+    },
+    "<*> torus sender <*> retransmission error(s) (dcr <*>) detected and corrected": {
+      "hist": [
+        {
+          "1": 193,
+          "10": 2,
+          "11": 1,
+          "12": 4,
+          "2": 87,
+          "3": 33,
+          "4": 21,
+          "5": 4,
+          "6": 17,
+          "7": 1,
+          "8": 1,
+          "9": 6
+        },
+        { "1": 4, "2": 2, "3": 1, "4": 1 }
+      ],
+      "lines": [835, 0],
+      "windows": [370, 8]
+    },
+    "<*> torus sender <*> retransmission error(s) (dcr <*>) detected and corrected over <*> seconds": {
+      "hist": [
+        {
+          "1": 40,
+          "10": 31,
+          "2": 23,
+          "3": 7,
+          "4": 4,
+          "5": 5,
+          "6": 2,
+          "7": 1,
+          "8": 2,
+          "9": 6
+        },
+        { "1": 2, "2": 1, "3": 2, "6": 1, "7": 1, "8": 1, "9": 2 }
+      ],
+      "lines": [596, 0],
+      "windows": [121, 10]
+    },
+    "<*> total interrupts. <*> critical input interrupts. <*> microseconds total spent on critical input interrupts, <*> microseconds max time in a critical input interrupt.": {
+      "hist": [
+        {
+          "1": 1,
+          "10": 3215,
+          "11": 1688,
+          "12": 784,
+          "13": 321,
+          "14": 102,
+          "15": 26,
+          "16": 7,
+          "3": 3,
+          "4": 9,
+          "5": 25,
+          "6": 127,
+          "7": 325,
+          "8": 858,
+          "9": 1770
+        },
+        { "5": 2, "8": 3, "9": 3 }
+      ],
+      "lines": [92292, 0],
+      "windows": [9261, 8]
+    },
+    "<*> tree receiver <*> in re-synch state event(s) (dcr <*>) detected": {
+      "hist": [
+        {
+          "1": 832,
+          "10": 3,
+          "11": 1,
+          "12": 1,
+          "13": 1,
+          "14": 5,
+          "15": 1,
+          "16": 1,
+          "17": 3,
+          "18": 1,
+          "19": 1,
+          "2": 626,
+          "20": 19,
+          "3": 238,
+          "4": 155,
+          "5": 78,
+          "6": 49,
+          "7": 18,
+          "8": 10,
+          "9": 7
+        },
+        {
+          "1": 23,
+          "10": 2,
+          "11": 1,
+          "2": 23,
+          "3": 17,
+          "4": 12,
+          "5": 2,
+          "6": 2,
+          "8": 1,
+          "9": 1
+        }
+      ],
+      "lines": [5244, 0],
+      "windows": [2050, 84]
+    },
+    "<*> tree receiver <*> in re-synch state event(s) (dcr <*>) detected over <*> seconds": {
+      "hist": [
+        {
+          "1": 124,
+          "10": 10,
+          "11": 4,
+          "12": 4,
+          "13": 3,
+          "2": 176,
+          "3": 99,
+          "4": 54,
+          "5": 58,
+          "6": 26,
+          "7": 21,
+          "8": 15,
+          "9": 6
+        },
+        { "1": 9, "10": 1, "2": 14, "3": 6, "4": 2, "6": 2, "7": 1 }
+      ],
+      "lines": [2079, 0],
+      "windows": [600, 35]
+    },
+    "<*> with VPD of <*>: IBM Part Number: <*>, Vendor: <*>, Vendor Serial Number: <*>, Assembly Revision: <*>, Code Revision: <*>, Manufacture Date: <*>, Manufacture Location: <*> is usable but not a supported version": {
+      "hist": [{ "1": 1 }, {}],
+      "lines": [1, 0],
+      "windows": [1, 0]
+    },
+    "<*>, max=<*>": {
+      "hist": [
+        { "13": 2, "15": 1, "18": 1, "4": 1 },
+        { "1": 2, "11": 1, "12": 1, "3": 1, "5": 1, "6": 1 }
+      ],
+      "lines": [102, 0],
+      "windows": [5, 7]
+    },
+    "BGLMaster has been started: ./BGLMaster --consoleip <*> --consoleport <*> --configfile <*>": {
+      "hist": [{ "1": 2 }, { "1": 1 }],
+      "lines": [3, 0],
+      "windows": [2, 1]
+    },
+    "BGLMaster has been started: ./BGLMaster --consoleip <*> --consoleport <*> --configfile <*> --autorestart <*>": {
+      "hist": [{ "1": 16, "2": 5, "4": 1 }, { "1": 5 }],
+      "lines": [35, 0],
+      "windows": [22, 5]
+    },
+    "BGLMaster has been started: ./BGLMaster --consoleip <*> --consoleport <*> --configfile <*> --autorestart <*> --db2profile <*> --dbproperties <*>": {
+      "hist": [{ "1": 8 }, { "1": 11 }],
+      "lines": [19, 0],
+      "windows": [8, 11]
+    },
+    "Bad cable going into LinkCard (<*>) Jtag (<*>) Port (<*>) - <*> bad wires": {
+      "hist": [
+        { "1": 2, "16": 1, "2": 1, "20": 5, "3": 1, "4": 1 },
+        { "1": 1 }
+      ],
+      "lines": [128, 0],
+      "windows": [11, 1]
+    },
+    "BglIdoChip table has <*> IDOs with the same IP address <*>": {
+      "hist": [{ "1": 2, "2": 1, "3": 1 }, {}],
+      "lines": [7, 0],
+      "windows": [4, 0]
+    },
+    "CE sym <*>, at <*>, mask <*>": {
+      "hist": [
+        {
+          "1": 678,
+          "10": 336,
+          "11": 367,
+          "12": 374,
+          "13": 358,
+          "14": 484,
+          "15": 433,
+          "16": 535,
+          "17": 540,
+          "18": 736,
+          "19": 815,
+          "2": 452,
+          "20": 2269,
+          "3": 292,
+          "4": 283,
+          "5": 315,
+          "6": 354,
+          "7": 276,
+          "8": 311,
+          "9": 291
+        },
+        {
+          "1": 63,
+          "10": 10,
+          "11": 3,
+          "12": 2,
+          "13": 2,
+          "14": 9,
+          "15": 2,
+          "16": 2,
+          "17": 2,
+          "18": 2,
+          "19": 1,
+          "2": 41,
+          "3": 35,
+          "4": 22,
+          "5": 21,
+          "6": 12,
+          "7": 6,
+          "8": 8,
+          "9": 10
+        }
+      ],
+      "lines": [137162, 0],
+      "windows": [10499, 253]
+    },
+    "Can not get assembly information for node card": {
+      "hist": [
+        {
+          "1": 100,
+          "10": 480,
+          "11": 50,
+          "12": 7,
+          "13": 2,
+          "14": 1,
+          "15": 6,
+          "17": 1,
+          "2": 77,
+          "3": 67,
+          "4": 86,
+          "5": 81,
+          "6": 106,
+          "7": 116,
+          "8": 170,
+          "9": 235
+        },
+        { "1": 3, "2": 3, "3": 4, "4": 3, "5": 1, "6": 2, "7": 4, "8": 1 }
+      ],
+      "lines": [11794, 0],
+      "windows": [1585, 21]
+    },
+    "Controlling BG/L rows [ <*> ]": {
+      "hist": [{ "1": 31, "2": 1, "4": 1 }, { "1": 6 }],
+      "lines": [43, 0],
+      "windows": [33, 6]
+    },
+    "DDR machine check register: <*> <*>": {
+      "hist": [{}, { "1": 28 }],
+      "lines": [0, 28],
+      "windows": [0, 28]
+    },
+    "EndServiceAction <*> performed upon <*> by <*>": {
+      "hist": [
+        { "1": 106, "2": 15, "3": 7, "4": 1 },
+        { "1": 15, "2": 2 }
+      ],
+      "lines": [180, 0],
+      "windows": [129, 17]
+    },
+    "EndServiceAction is restarting the <*> cards in Midplane <*> as part of Service Action <*>": {
+      "hist": [{ "1": 14, "2": 3, "3": 2, "4": 2 }, { "1": 1 }],
+      "lines": [35, 0],
+      "windows": [21, 1]
+    },
+    "EndServiceAction is restarting the LinkCards in midplane <*> as part of Service Action <*>": {
+      "hist": [{ "1": 57, "2": 14, "3": 4, "4": 4, "5": 3, "7": 1 }, {}],
+      "lines": [135, 0],
+      "windows": [83, 0]
+    },
+    "EndServiceAction is restarting the NodeCards in midplane <*> as part of Service Action <*>": {
+      "hist": [
+        { "1": 115, "2": 24, "3": 5, "4": 8, "5": 2, "7": 1 },
+        { "1": 16, "2": 2 }
+      ],
+      "lines": [247, 0],
+      "windows": [155, 18]
+    },
+    "Error receiving packet on tree network, expecting type <*> instead of type <*> (softheader=<*> <*> <*> <*>) PSR0=<*> PSR1=<*> PRXF=<*> PIXF=<*>": {
+      "hist": [
+        {},
+        {
+          "10": 1,
+          "12": 1,
+          "16": 1,
+          "17": 1,
+          "20": 201,
+          "3": 2,
+          "5": 2,
+          "6": 1,
+          "7": 2,
+          "8": 1
+        }
+      ],
+      "lines": [0, 4119],
+      "windows": [0, 213]
+    },
+    "Error sending packet on tree network, packet at address <*> is not aligned": {
+      "hist": [{}, { "4": 1 }],
+      "lines": [4, 0],
+      "windows": [0, 1]
+    },
+    "Error: unable to mount filesystem": {
+      "hist": [{}, { "1": 1, "16": 2, "17": 1, "2": 1, "20": 17 }],
+      "lines": [0, 392],
+      "windows": [0, 22]
+    },
+    "Floating Point Registers:": {
+      "hist": [{ "1": 3 }, { "1": 34 }],
+      "lines": [37, 0],
+      "windows": [3, 34]
+    },
+    "Floating Point Status and Control Register: <*>": {
+      "hist": [{ "1": 46 }, {}],
+      "lines": [46, 0],
+      "windows": [46, 0]
+    },
+    "Found invalid node ecid in processor card slot <*>, ecid <*>": {
+      "hist": [
+        {
+          "1": 2,
+          "10": 124,
+          "11": 73,
+          "12": 18,
+          "13": 10,
+          "14": 4,
+          "15": 4,
+          "16": 1,
+          "2": 2,
+          "4": 2,
+          "5": 5,
+          "6": 12,
+          "7": 14,
+          "8": 41,
+          "9": 93
+        },
+        {}
+      ],
+      "lines": [3895, 0],
+      "windows": [405, 0]
+    },
+    "General Purpose Registers:": {
+      "hist": [{ "1": 47 }, {}],
+      "lines": [47, 0],
+      "windows": [47, 0]
+    },
+    "Ido chip status changed: <*> ip=<*> v=<*> t=<*> status=<*> <*>": {
+      "hist": [
+        {
+          "1": 22,
+          "10": 8,
+          "11": 9,
+          "12": 4,
+          "13": 14,
+          "14": 5,
+          "15": 4,
+          "16": 6,
+          "17": 3,
+          "18": 14,
+          "19": 6,
+          "2": 6,
+          "20": 355,
+          "3": 4,
+          "4": 7,
+          "5": 2,
+          "6": 7,
+          "7": 5,
+          "8": 3,
+          "9": 5
+        },
+        { "1": 4, "10": 1, "2": 3, "3": 1, "5": 1, "7": 1, "8": 1 }
+      ],
+      "lines": [8425, 0],
+      "windows": [489, 12]
+    },
+    "Ido packet timeout": {
+      "hist": [
+        {
+          "1": 24,
+          "10": 6,
+          "11": 4,
+          "12": 9,
+          "13": 6,
+          "14": 19,
+          "15": 8,
+          "16": 10,
+          "17": 2,
+          "19": 2,
+          "2": 26,
+          "20": 27,
+          "3": 50,
+          "4": 79,
+          "5": 56,
+          "6": 45,
+          "7": 14,
+          "8": 16,
+          "9": 2
+        },
+        { "1": 3, "2": 2 }
+      ],
+      "lines": [2791, 0],
+      "windows": [405, 5]
+    },
+    "Kernel detected <*> integer alignment exceptions (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*>": {
+      "hist": [
+        { "13": 2, "15": 2, "17": 1, "18": 1, "20": 774, "5": 1, "6": 1 },
+        {
+          "10": 9,
+          "11": 2,
+          "13": 1,
+          "15": 1,
+          "16": 2,
+          "18": 1,
+          "6": 1,
+          "8": 2,
+          "9": 2
+        }
+      ],
+      "lines": [15812, 0],
+      "windows": [782, 21]
+    },
+    "L1 DCACHE summary averages: #ofDirtyLines: <*> out of <*> #ofDirtyDblWord: <*> out of <*>": {
+      "hist": [
+        {
+          "1": 2,
+          "10": 10,
+          "11": 11,
+          "12": 15,
+          "13": 9,
+          "14": 12,
+          "15": 11,
+          "16": 14,
+          "17": 10,
+          "18": 7,
+          "19": 18,
+          "20": 15,
+          "3": 4,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 2,
+          "8": 4,
+          "9": 4
+        },
+        {}
+      ],
+      "lines": [2139, 0],
+      "windows": [154, 0]
+    },
+    "L3 correctable errors exceeds threshold (iar <*> lr <*>)": {
+      "hist": [{ "1": 1 }, { "10": 1, "3": 1 }],
+      "lines": [14, 0],
+      "windows": [1, 2]
+    },
+    "L3 ecc control register: <*>": {
+      "hist": [{ "1": 34 }, {}],
+      "lines": [34, 0],
+      "windows": [34, 0]
+    },
+    "L3 ecc status register: <*>": {
+      "hist": [{ "1": 32 }, { "1": 1 }],
+      "lines": [33, 0],
+      "windows": [32, 1]
+    },
+    "L3 global control register: <*>": {
+      "hist": [{ "1": 32 }, {}],
+      "lines": [32, 0],
+      "windows": [32, 0]
+    },
+    "L3 major internal error": {
+      "hist": [{}, { "1": 1 }],
+      "lines": [0, 1],
+      "windows": [0, 1]
+    },
+    "Link PGOOD error latched on link card": {
+      "hist": [{ "1": 1, "10": 18, "12": 1, "3": 2, "8": 1 }, { "6": 1 }],
+      "lines": [213, 0],
+      "windows": [23, 1]
+    },
+    "LinkCard is not fully functional": {
+      "hist": [
+        {
+          "1": 12,
+          "10": 5,
+          "2": 2,
+          "3": 1,
+          "4": 5,
+          "5": 2,
+          "6": 1,
+          "7": 3,
+          "9": 4
+        },
+        { "2": 1 }
+      ],
+      "lines": [164, 0],
+      "windows": [35, 1]
+    },
+    "LinkCard power module <*> is not accessible": {
+      "hist": [
+        {
+          "1": 6,
+          "10": 6,
+          "11": 2,
+          "12": 1,
+          "13": 1,
+          "2": 13,
+          "3": 1,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "7": 4,
+          "9": 1
+        },
+        { "1": 2, "2": 1 }
+      ],
+      "lines": [211, 0],
+      "windows": [41, 3]
+    },
+    "Lustre mount FAILED : <*> : block_id : location": {
+      "hist": [
+        {},
+        {
+          "1": 1,
+          "10": 1,
+          "12": 3,
+          "15": 1,
+          "19": 1,
+          "2": 3,
+          "20": 156,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "8": 1,
+          "9": 1
+        }
+      ],
+      "lines": [0, 3236],
+      "windows": [0, 171]
+    },
+    "Lustre mount FAILED : <*> : point <*>": {
+      "hist": [
+        {},
+        {
+          "1": 1,
+          "10": 2,
+          "12": 4,
+          "13": 1,
+          "14": 3,
+          "15": 4,
+          "16": 5,
+          "17": 1,
+          "18": 5,
+          "19": 12,
+          "2": 2,
+          "20": 876,
+          "3": 3,
+          "4": 4,
+          "5": 2,
+          "6": 5,
+          "7": 3,
+          "8": 5,
+          "9": 5
+        }
+      ],
+      "lines": [0, 18294],
+      "windows": [0, 943]
+    },
+    "MACHINE CHECK DCR read timeout (mc=<*> iar <*> lr <*>)": {
+      "hist": [{ "17": 1, "20": 519 }, { "16": 1 }],
+      "lines": [10413, 0],
+      "windows": [520, 1]
+    },
+    "MACHINE CHECK PLB write IRQ (mc=<*> iar <*> lr <*>)": {
+      "hist": [{ "1": 1 }, {}],
+      "lines": [1, 0],
+      "windows": [1, 0]
+    },
+    "MailboxMonitor::serviceMailboxes() lib_ido_error: <*> socket closed": {
+      "hist": [
+        {},
+        {
+          "1": 1,
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "2": 1,
+          "20": 2,
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      ],
+      "lines": [0, 91],
+      "windows": [0, 10]
+    },
+    "Microloader Assertion": {
+      "hist": [{}, { "15": 1, "19": 1, "2": 1, "20": 47, "5": 1 }],
+      "lines": [1, 980],
+      "windows": [0, 51]
+    },
+    "MidplaneSwitchController performing bit sparing on <*> bit <*>": {
+      "hist": [
+        {
+          "1": 125,
+          "14": 1,
+          "15": 1,
+          "16": 1,
+          "19": 1,
+          "2": 79,
+          "3": 11,
+          "4": 12,
+          "5": 2,
+          "6": 3,
+          "7": 2,
+          "8": 1
+        },
+        { "1": 25, "2": 25, "3": 5, "4": 1, "7": 3 }
+      ],
+      "lines": [593, 0],
+      "windows": [239, 59]
+    },
+    "MidplaneSwitchController::parityAlignment() pap failed: <*> status=<*>": {
+      "hist": [{}, { "2": 3, "4": 1 }],
+      "lines": [0, 10],
+      "windows": [0, 4]
+    },
+    "MidplaneSwitchController::receiveTrain() iap failed: <*>, status=<*>": {
+      "hist": [{}, { "1": 2, "2": 5, "20": 1, "4": 1, "6": 2, "7": 1 }],
+      "lines": [0, 55],
+      "windows": [0, 12]
+    },
+    "MidplaneSwitchController::sendTrain() port disconnected: <*>": {
+      "hist": [{}, { "2": 2, "4": 2, "6": 1 }],
+      "lines": [0, 18],
+      "windows": [0, 5]
+    },
+    "Missing reverse cable: Cable <*> is present BUT the reverse cable <*> is missing": {
+      "hist": [
+        { "1": 3, "16": 2, "17": 1, "18": 1, "20": 10, "7": 1 },
+        { "1": 1 }
+      ],
+      "lines": [278, 0],
+      "windows": [18, 1]
+    },
+    "NFS Mount failed on <*>, slept <*> seconds, retrying (<*>)": {
+      "hist": [
+        { "15": 1, "18": 1, "20": 91, "3": 1, "5": 1, "6": 2, "9": 1 },
+        { "3": 1 }
+      ],
+      "lines": [1885, 0],
+      "windows": [98, 1]
+    },
+    "New ido chip inserted into the database: <*> ip=<*> v=<*> t=<*>": {
+      "hist": [
+        {
+          "1": 22,
+          "10": 9,
+          "11": 9,
+          "12": 6,
+          "13": 7,
+          "14": 6,
+          "15": 9,
+          "16": 15,
+          "17": 11,
+          "18": 14,
+          "19": 13,
+          "2": 13,
+          "20": 23,
+          "3": 8,
+          "4": 14,
+          "5": 4,
+          "6": 13,
+          "7": 6,
+          "8": 6,
+          "9": 4
+        },
+        { "1": 2 }
+      ],
+      "lines": [2311, 0],
+      "windows": [212, 2]
+    },
+    "No power module <*> found found on link card": {
+      "hist": [{}, { "1": 2 }],
+      "lines": [0, 2],
+      "windows": [0, 2]
+    },
+    "Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*>, found <*>": {
+      "hist": [
+        {
+          "1": 29,
+          "10": 173,
+          "11": 82,
+          "12": 60,
+          "13": 25,
+          "14": 29,
+          "15": 21,
+          "16": 39,
+          "17": 22,
+          "18": 31,
+          "19": 17,
+          "2": 168,
+          "20": 231,
+          "3": 42,
+          "4": 120,
+          "5": 44,
+          "6": 96,
+          "7": 40,
+          "8": 89,
+          "9": 111
+        },
+        {
+          "1": 3,
+          "10": 1,
+          "13": 2,
+          "17": 1,
+          "2": 1,
+          "3": 2,
+          "4": 6,
+          "6": 2,
+          "7": 1,
+          "8": 1
+        }
+      ],
+      "lines": [14770, 0],
+      "windows": [1469, 20]
+    },
+    "Node card VPD check: missing <*>, VPD ecid <*> in processor card slot <*>": {
+      "hist": [
+        {
+          "1": 1,
+          "10": 1,
+          "11": 3,
+          "12": 2,
+          "13": 3,
+          "14": 1,
+          "16": 3,
+          "18": 2,
+          "19": 1,
+          "2": 12,
+          "20": 11,
+          "3": 6,
+          "4": 6,
+          "5": 1,
+          "6": 3,
+          "7": 1,
+          "8": 2,
+          "9": 6
+        },
+        {}
+      ],
+      "lines": [610, 0],
+      "windows": [65, 0]
+    },
+    "Node card is not fully functional": {
+      "hist": [
+        {
+          "1": 119,
+          "10": 478,
+          "11": 51,
+          "12": 9,
+          "13": 2,
+          "15": 5,
+          "16": 2,
+          "17": 1,
+          "2": 77,
+          "3": 64,
+          "4": 78,
+          "5": 98,
+          "6": 99,
+          "7": 113,
+          "8": 162,
+          "9": 243
+        },
+        { "1": 3, "14": 1, "2": 2, "3": 4, "4": 5, "5": 1, "7": 6, "9": 1 }
+      ],
+      "lines": [11843, 0],
+      "windows": [1601, 23]
+    },
+    "Node card status: <*> is (are) active. Clock Mode is <*>. Clock Select is <*>. Phy JTAG Reset is <*>. ASIC JTAG Reset is <*>. TEMPERATURE MASK IS ACTIVE. No temperature error. Temperature Limit Error Latch is clear. PGOOD is <*>. PGOOD error latch is clear. MPGOOD is <*>. MPGOOD error latch is clear. The <*> volt rail is <*>. The <*> volt rail is <*>.": {
+      "hist": [{ "1": 1 }, {}],
+      "lines": [1, 0],
+      "windows": [1, 0]
+    },
+    "Node card status: <*> is (are) active. Clock Mode is <*>. Clock Select is <*>. Phy JTAG Reset is <*>. ASIC JTAG Reset is <*>. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD is <*>. PGOOD error latch is clear. MPGOOD is <*>. MPGOOD error latch is clear. The <*> volt rail is <*>. The <*> volt rail is <*>.": {
+      "hist": [
+        { "1": 59, "2": 12, "3": 4, "4": 1, "5": 2, "6": 1, "8": 1 },
+        {}
+      ],
+      "lines": [123, 0],
+      "windows": [80, 0]
+    },
+    "Node card status: no ALERTs are active. Clock Mode is <*>. Clock Select is <*>. Phy JTAG Reset is <*>. ASIC JTAG Reset is <*>. Temperature Mask is <*>. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS <*>. PGOOD ERROR LATCH IS <*>. MPGOOD IS <*>. MPGOOD ERROR LATCH IS <*>. The <*> volt rail is <*>. THE <*> VOLT RAIL IS <*>.": {
+      "hist": [{ "1": 1 }, {}],
+      "lines": [1, 0],
+      "windows": [1, 0]
+    },
+    "NodeCard VPD chip is not accessible": {
+      "hist": [{ "1": 1 }, {}],
+      "lines": [1, 0],
+      "windows": [1, 0]
+    },
+    "NodeCard VPD is corrupt": {
+      "hist": [{ "1": 4, "4": 1 }, {}],
+      "lines": [8, 0],
+      "windows": [5, 0]
+    },
+    "NodeCard is not fully functional": {
+      "hist": [{ "1": 38, "2": 1 }, {}],
+      "lines": [40, 0],
+      "windows": [39, 0]
+    },
+    "NodeCard power module <*> is not accessible": {
+      "hist": [{ "1": 101, "2": 23, "3": 3, "4": 3 }, {}],
+      "lines": [168, 0],
+      "windows": [130, 0]
+    },
+    "NodeCard temperature sensor chip <*> is not accessible": {
+      "hist": [{ "5": 1 }, {}],
+      "lines": [5, 0],
+      "windows": [1, 0]
+    },
+    "Power Good signal deactivated: <*>. A service action may be required.": {
+      "hist": [{}, { "11": 1, "2": 1 }],
+      "lines": [0, 13],
+      "windows": [0, 2]
+    },
+    "Power deactivated: <*>": {
+      "hist": [
+        {},
+        {
+          "1": 1,
+          "10": 1,
+          "11": 2,
+          "12": 1,
+          "15": 1,
+          "16": 1,
+          "18": 1,
+          "5": 1,
+          "6": 1,
+          "9": 1
+        }
+      ],
+      "lines": [0, 114],
+      "windows": [0, 11]
+    },
+    "PrepareForService is being done on this Midplane (<*>, <*>, <*>) by <*>": {
+      "hist": [{ "1": 10, "2": 3, "4": 1, "5": 1, "6": 1 }, { "1": 2 }],
+      "lines": [33, 0],
+      "windows": [16, 2]
+    },
+    "PrepareForService shutting down NodeCard(<*>, <*>, <*>, <*>, <*>) as part of Service Action <*>": {
+      "hist": [
+        {
+          "1": 39,
+          "10": 5,
+          "11": 4,
+          "12": 5,
+          "13": 8,
+          "14": 5,
+          "15": 1,
+          "16": 6,
+          "17": 2,
+          "18": 1,
+          "19": 2,
+          "2": 12,
+          "20": 4,
+          "3": 6,
+          "4": 7,
+          "5": 2,
+          "6": 2,
+          "7": 10,
+          "8": 5,
+          "9": 9
+        },
+        { "1": 17, "15": 1, "18": 1, "2": 3, "3": 1, "8": 1 }
+      ],
+      "lines": [998, 0],
+      "windows": [135, 24]
+    },
+    "Problem communicating with service card, ido chip: <*>. java.io.IOException: Could not find EthernetSwitch on port:address <*>": {
+      "hist": [{ "1": 45, "18": 1, "2": 3, "20": 3, "9": 1 }, {}],
+      "lines": [138, 0],
+      "windows": [53, 0]
+    },
+    "Problem reading the ethernet arl entries fro the service card: <*>: while executing I2C Operation caught <*>: Communication error: (<*> is in state = <*>, sequenceNumberIsOk = <*>, ExpectedSequenceNumber = <*>, Reply Sequence Number = <*>, timedOut = <*>, retries = <*>, timeout = <*>, Expected Op Command = <*>, Actual Op Reply = <*>, Expected Sync Command = <*>, Actual Sync Reply = <*>)": {
+      "hist": [{ "1": 1, "2": 1 }, {}],
+      "lines": [3, 0],
+      "windows": [2, 0]
+    },
+    "Running as background command": {
+      "hist": [{ "1": 32, "2": 1, "4": 1 }, { "1": 5 }],
+      "lines": [43, 0],
+      "windows": [34, 5]
+    },
+    "SerialNumber(<*>) IpAddress(<*>) Status(<*>)": {
+      "hist": [{ "12": 1, "13": 1, "2": 1, "3": 1, "4": 1, "6": 1 }, {}],
+      "lines": [40, 0],
+      "windows": [6, 0]
+    },
+    "Special Purpose Registers:": {
+      "hist": [{ "1": 48 }, {}],
+      "lines": [48, 0],
+      "windows": [48, 0]
+    },
+    "Starting SystemController": {
+      "hist": [{ "1": 29, "2": 3, "3": 1 }, { "1": 7 }],
+      "lines": [45, 0],
+      "windows": [33, 7]
+    },
+    "Target=<*> Message=<*>": {
+      "hist": [{ "1": 1, "4": 1 }, {}],
+      "lines": [5, 0],
+      "windows": [2, 0]
+    },
+    "Target=<*> Message=<*> JtagId = <*>": {
+      "hist": [
+        { "4": 3, "5": 1, "7": 1, "8": 1 },
+        { "1": 1, "4": 2 }
+      ],
+      "lines": [41, 0],
+      "windows": [6, 3]
+    },
+    "Temperature Over Limit on link card": {
+      "hist": [
+        {
+          "10": 18,
+          "12": 1,
+          "17": 1,
+          "19": 1,
+          "2": 1,
+          "20": 16,
+          "3": 1,
+          "4": 1,
+          "8": 1
+        },
+        { "1": 1, "12": 1, "17": 1 }
+      ],
+      "lines": [595, 0],
+      "windows": [41, 3]
+    },
+    "Torus non-recoverable error DCRs follow.": {
+      "hist": [{}, { "1": 2, "5": 1 }],
+      "lines": [7, 0],
+      "windows": [0, 3]
+    },
+    "address parity error..<*>": {
+      "hist": [{ "1": 18 }, { "1": 10 }],
+      "lines": [28, 0],
+      "windows": [18, 10]
+    },
+    "auxiliary processor.........................<*>": {
+      "hist": [
+        {
+          "1": 7,
+          "10": 284,
+          "11": 47,
+          "12": 1,
+          "13": 1,
+          "15": 1,
+          "18": 2,
+          "2": 1,
+          "20": 93,
+          "4": 2,
+          "5": 1,
+          "6": 1,
+          "8": 2,
+          "9": 80
+        },
+        { "1": 2 }
+      ],
+      "lines": [6059, 0],
+      "windows": [523, 2]
+    },
+    "ax=<*>": { "hist": [{}, { "8": 1 }], "lines": [8, 0], "windows": [0, 1] },
+    "byte ordering exception.....................<*>": {
+      "hist": [
+        {
+          "1": 9,
+          "10": 291,
+          "11": 40,
+          "12": 1,
+          "15": 1,
+          "16": 2,
+          "2": 1,
+          "20": 63,
+          "3": 1,
+          "6": 1,
+          "7": 1,
+          "8": 3,
+          "9": 75
+        },
+        { "1": 3 }
+      ],
+      "lines": [5398, 0],
+      "windows": [489, 3]
+    },
+    "capture valid.........<*>": {
+      "hist": [{ "1": 12 }, { "1": 12 }],
+      "lines": [24, 0],
+      "windows": [12, 12]
+    },
+    "chip select...........<*>": {
+      "hist": [{ "1": 19 }, { "1": 7 }],
+      "lines": [26, 0],
+      "windows": [19, 7]
+    },
+    "ciod: <*> coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>": {
+      "hist": [
+        {
+          "1": 2,
+          "10": 6,
+          "11": 5,
+          "12": 7,
+          "13": 3,
+          "14": 1,
+          "15": 2,
+          "16": 7,
+          "17": 2,
+          "18": 5,
+          "19": 4,
+          "2": 3,
+          "20": 78,
+          "3": 2,
+          "4": 3,
+          "5": 3,
+          "6": 4,
+          "7": 5,
+          "8": 9,
+          "9": 8
+        },
+        { "13": 1 }
+      ],
+      "lines": [2411, 0],
+      "windows": [159, 1]
+    },
+    "ciod: Error creating node map from file <*>: Bad file descriptor": {
+      "hist": [{ "12": 1, "15": 1, "20": 69, "8": 1 }, {}],
+      "lines": [1415, 0],
+      "windows": [72, 0]
+    },
+    "ciod: Error creating node map from file <*>: Block device required": {
+      "hist": [
+        {
+          "10": 2,
+          "11": 4,
+          "12": 3,
+          "13": 2,
+          "15": 1,
+          "16": 2,
+          "2": 3,
+          "20": 14,
+          "3": 1,
+          "4": 6,
+          "5": 2,
+          "7": 1,
+          "8": 14,
+          "9": 3
+        },
+        {}
+      ],
+      "lines": [642, 0],
+      "windows": [58, 0]
+    },
+    "ciod: Error creating node map from file <*>: Device or resource busy": {
+      "hist": [{}, { "20": 18, "5": 1, "7": 1 }],
+      "lines": [0, 372],
+      "windows": [0, 20]
+    },
+    "ciod: Error creating node map from file <*>: No child processes": {
+      "hist": [{}, { "15": 2, "17": 1, "20": 5, "6": 1 }],
+      "lines": [0, 153],
+      "windows": [0, 9]
+    },
+    "ciod: Error creating node map from file <*>: No such file or directory": {
+      "hist": [{ "6": 1, "8": 1 }, {}],
+      "lines": [14, 0],
+      "windows": [2, 0]
+    },
+    "ciod: Error creating node map from file <*>: Permission denied": {
+      "hist": [
+        {
+          "1": 4,
+          "10": 2,
+          "11": 3,
+          "12": 1,
+          "13": 1,
+          "14": 3,
+          "15": 1,
+          "16": 1,
+          "17": 2,
+          "18": 3,
+          "2": 2,
+          "20": 30,
+          "3": 2,
+          "4": 1,
+          "6": 1,
+          "7": 2,
+          "8": 1,
+          "9": 1
+        },
+        { "5": 1 }
+      ],
+      "lines": [899, 0],
+      "windows": [61, 1]
+    },
+    "ciod: Error loading <*>: invalid or missing program image, Exec format error": {
+      "hist": [{ "10": 1, "17": 1, "18": 1, "20": 768, "8": 2 }, {}],
+      "lines": [15421, 0],
+      "windows": [773, 0]
+    },
+    "ciod: Error loading <*>: invalid or missing program image, No such file or directory": {
+      "hist": [
+        {
+          "1": 18,
+          "10": 24,
+          "11": 12,
+          "12": 13,
+          "13": 12,
+          "14": 11,
+          "15": 7,
+          "16": 10,
+          "17": 2,
+          "18": 9,
+          "19": 4,
+          "2": 21,
+          "20": 1524,
+          "3": 20,
+          "4": 9,
+          "5": 14,
+          "6": 20,
+          "7": 9,
+          "8": 31,
+          "9": 20
+        },
+        {
+          "1": 2,
+          "10": 1,
+          "12": 1,
+          "13": 2,
+          "3": 2,
+          "4": 1,
+          "6": 1,
+          "8": 17,
+          "9": 1
+        }
+      ],
+      "lines": [32903, 0],
+      "windows": [1790, 28]
+    },
+    "ciod: Error loading <*>: invalid or missing program image, Permission denied": {
+      "hist": [
+        {
+          "1": 3,
+          "10": 16,
+          "11": 10,
+          "12": 12,
+          "13": 7,
+          "14": 16,
+          "15": 9,
+          "16": 5,
+          "17": 13,
+          "18": 17,
+          "19": 14,
+          "2": 3,
+          "20": 1391,
+          "3": 2,
+          "5": 4,
+          "6": 7,
+          "7": 5,
+          "8": 7,
+          "9": 5
+        },
+        { "18": 1, "7": 1 }
+      ],
+      "lines": [29795, 0],
+      "windows": [1546, 2]
+    },
+    "ciod: Error loading <*>: program image too big, <*> > <*>": {
+      "hist": [
+        {
+          "1": 2,
+          "12": 4,
+          "13": 1,
+          "15": 1,
+          "16": 1,
+          "17": 1,
+          "18": 1,
+          "2": 1,
+          "20": 41,
+          "3": 1,
+          "4": 1,
+          "5": 3,
+          "6": 1,
+          "7": 1,
+          "8": 8
+        },
+        {}
+      ],
+      "lines": [1050, 0],
+      "windows": [68, 0]
+    },
+    "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*>: Link has been severed": {
+      "hist": [
+        {},
+        {
+          "1": 3,
+          "10": 4,
+          "11": 2,
+          "12": 2,
+          "13": 2,
+          "14": 2,
+          "15": 2,
+          "16": 1,
+          "17": 3,
+          "18": 2,
+          "19": 11,
+          "2": 2,
+          "20": 499,
+          "3": 3,
+          "4": 2,
+          "5": 1,
+          "6": 2,
+          "7": 1,
+          "8": 1,
+          "9": 2
+        }
+      ],
+      "lines": [0, 10536],
+      "windows": [0, 547]
+    },
+    "ciod: Error reading message prefix on CioStream socket to <*>, Connection reset by peer": {
+      "hist": [
+        {},
+        {
+          "10": 3,
+          "11": 8,
+          "12": 9,
+          "13": 17,
+          "14": 8,
+          "15": 3,
+          "16": 2,
+          "17": 2,
+          "18": 1,
+          "19": 4,
+          "20": 17,
+          "4": 3,
+          "5": 2,
+          "6": 3,
+          "7": 3,
+          "8": 4,
+          "9": 4
+        }
+      ],
+      "lines": [0, 1233],
+      "windows": [0, 93]
+    },
+    "ciod: Error reading message prefix on CioStream socket to <*>, Connection timed out": {
+      "hist": [{}, { "12": 1, "16": 2, "20": 71, "9": 1 }],
+      "lines": [0, 1473],
+      "windows": [0, 75]
+    },
+    "ciod: Error reading message prefix on CioStream socket to <*>, Link has been severed": {
+      "hist": [
+        {},
+        {
+          "1": 18,
+          "10": 40,
+          "11": 31,
+          "12": 37,
+          "13": 37,
+          "14": 29,
+          "15": 17,
+          "16": 33,
+          "17": 16,
+          "18": 13,
+          "19": 15,
+          "2": 23,
+          "20": 590,
+          "3": 19,
+          "4": 16,
+          "5": 26,
+          "6": 24,
+          "7": 18,
+          "8": 23,
+          "9": 15
+        }
+      ],
+      "lines": [0, 16350],
+      "windows": [0, 1040]
+    },
+    "ciod: In packet from node <*> (<*>), message code <*> is not <*> or <*> (softheader=<*>)": {
+      "hist": [
+        { "1": 13, "19": 1, "2": 2, "20": 3, "3": 2, "4": 1, "5": 1 },
+        { "1": 5 }
+      ],
+      "lines": [116, 0],
+      "windows": [23, 5]
+    },
+    "ciod: LOGIN chdir(<*>) failed: Input/output error": {
+      "hist": [{}, { "20": 21 }],
+      "lines": [0, 420],
+      "windows": [0, 21]
+    },
+    "ciod: LOGIN chdir(<*>) failed: No such file or directory": {
+      "hist": [
+        {
+          "1": 1,
+          "10": 4,
+          "11": 3,
+          "12": 1,
+          "13": 7,
+          "14": 4,
+          "15": 1,
+          "16": 1,
+          "17": 7,
+          "18": 5,
+          "19": 9,
+          "2": 4,
+          "20": 1475,
+          "3": 5,
+          "4": 4,
+          "5": 2,
+          "6": 7,
+          "7": 2,
+          "8": 3,
+          "9": 7
+        },
+        { "12": 2, "14": 1, "16": 1, "2": 2, "4": 1, "5": 1, "8": 1, "9": 1 }
+      ],
+      "lines": [30420, 0],
+      "windows": [1552, 10]
+    },
+    "ciod: LOGIN chdir(<*>) failed: Permission denied": {
+      "hist": [
+        { "11": 1, "14": 1, "19": 1, "2": 1, "20": 11, "6": 2, "7": 1, "8": 2 },
+        {}
+      ],
+      "lines": [301, 0],
+      "windows": [20, 0]
+    },
+    "ciod: Message code <*> is not <*> or <*>": {
+      "hist": [
+        {
+          "1": 4,
+          "10": 2,
+          "11": 1,
+          "12": 3,
+          "14": 2,
+          "15": 1,
+          "16": 2,
+          "17": 1,
+          "18": 1,
+          "2": 1,
+          "20": 57,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 1,
+          "7": 3,
+          "8": 6,
+          "9": 5
+        },
+        { "1": 1 }
+      ],
+      "lines": [1468, 0],
+      "windows": [96, 1]
+    },
+    "ciod: Missing or invalid fields on line <*> of node map file <*>": {
+      "hist": [{ "20": 67, "4": 1 }, {}],
+      "lines": [1344, 0],
+      "windows": [68, 0]
+    },
+    "ciod: Received signal <*>, code=<*>, errno=<*>, address=<*>": {
+      "hist": [
+        {
+          "1": 5,
+          "12": 2,
+          "13": 3,
+          "14": 1,
+          "16": 4,
+          "17": 3,
+          "18": 1,
+          "19": 1,
+          "2": 5,
+          "20": 1126,
+          "3": 2,
+          "4": 3,
+          "5": 1,
+          "6": 2,
+          "7": 2,
+          "8": 1,
+          "9": 4
+        },
+        {
+          "1": 13,
+          "10": 25,
+          "11": 16,
+          "12": 13,
+          "13": 10,
+          "14": 16,
+          "15": 13,
+          "16": 9,
+          "17": 12,
+          "18": 7,
+          "19": 3,
+          "2": 12,
+          "3": 20,
+          "4": 36,
+          "5": 23,
+          "6": 35,
+          "7": 48,
+          "8": 50,
+          "9": 31
+        }
+      ],
+      "lines": [26100, 0],
+      "windows": [1166, 392]
+    },
+    "ciod: Unexpected eof at line <*> of node map file <*>": {
+      "hist": [{ "20": 8, "7": 2 }, { "5": 2 }],
+      "lines": [184, 0],
+      "windows": [10, 2]
+    },
+    "ciod: cpu <*> at treeaddr <*> sent unrecognized message <*>": {
+      "hist": [
+        {
+          "1": 5,
+          "10": 5,
+          "12": 4,
+          "14": 1,
+          "15": 2,
+          "16": 1,
+          "17": 1,
+          "18": 1,
+          "19": 1,
+          "2": 10,
+          "20": 62,
+          "3": 3,
+          "4": 1,
+          "5": 1,
+          "6": 2,
+          "7": 2,
+          "8": 5,
+          "9": 9
+        },
+        {}
+      ],
+      "lines": [1642, 0],
+      "windows": [116, 0]
+    },
+    "ciod: duplicate canonical-rank <*> to logical-rank <*> mapping at line <*> of node map file <*>": {
+      "hist": [{ "19": 1, "20": 16 }, { "13": 1 }],
+      "lines": [352, 0],
+      "windows": [17, 1]
+    },
+    "ciod: for node <*> read continuation request but ioState is <*>": {
+      "hist": [
+        {
+          "1": 4,
+          "11": 2,
+          "12": 1,
+          "13": 1,
+          "14": 2,
+          "2": 21,
+          "20": 5,
+          "3": 11
+        },
+        {}
+      ],
+      "lines": [254, 0],
+      "windows": [47, 0]
+    },
+    "ciod: for node <*>, incomplete data written to core file core.<*>": {
+      "hist": [{ "2": 1 }, {}],
+      "lines": [2, 0],
+      "windows": [1, 0]
+    },
+    "ciod: generated <*> core files for program <*>": {
+      "hist": [
+        {
+          "1": 42,
+          "10": 11,
+          "11": 5,
+          "12": 11,
+          "13": 12,
+          "14": 14,
+          "15": 12,
+          "16": 14,
+          "17": 18,
+          "18": 13,
+          "19": 8,
+          "2": 26,
+          "20": 2057,
+          "3": 15,
+          "4": 7,
+          "5": 9,
+          "6": 8,
+          "7": 12,
+          "8": 16,
+          "9": 9
+        },
+        {
+          "1": 1,
+          "10": 1,
+          "12": 1,
+          "13": 1,
+          "15": 1,
+          "18": 1,
+          "19": 2,
+          "2": 6,
+          "3": 1,
+          "7": 2,
+          "8": 1,
+          "9": 1
+        }
+      ],
+      "lines": [43591, 0],
+      "windows": [2319, 19]
+    },
+    "ciod: pollControlDescriptors: Detected the debugger died.": {
+      "hist": [
+        {
+          "1": 11,
+          "10": 2,
+          "11": 1,
+          "12": 1,
+          "13": 1,
+          "14": 4,
+          "15": 3,
+          "16": 10,
+          "17": 2,
+          "18": 7,
+          "19": 2,
+          "2": 20,
+          "20": 182,
+          "3": 3,
+          "4": 5,
+          "5": 4,
+          "6": 4,
+          "7": 5,
+          "8": 9,
+          "9": 1
+        },
+        {
+          "1": 3,
+          "12": 1,
+          "15": 1,
+          "2": 2,
+          "3": 2,
+          "4": 1,
+          "5": 1,
+          "7": 3,
+          "8": 1,
+          "9": 1
+        }
+      ],
+      "lines": [4482, 0],
+      "windows": [277, 16]
+    },
+    "ciodb exited abnormally due to signal: <*>": {
+      "hist": [{}, { "1": 11 }],
+      "lines": [0, 11],
+      "windows": [0, 11]
+    },
+    "ciodb exited normally with exit code <*>": {
+      "hist": [{ "1": 1 }, {}],
+      "lines": [1, 0],
+      "windows": [1, 0]
+    },
+    "ciodb has been restarted.": {
+      "hist": [
+        { "1": 31, "2": 7, "4": 1 },
+        { "1": 21, "2": 2 }
+      ],
+      "lines": [74, 0],
+      "windows": [39, 23]
+    },
+    "close EDRAM pages as soon as possible....<*>": {
+      "hist": [{ "1": 35 }, {}],
+      "lines": [35, 0],
+      "windows": [35, 0]
+    },
+    "command manager unit summary.....................<*>": {
+      "hist": [{ "1": 2 }, { "1": 26 }],
+      "lines": [28, 0],
+      "windows": [2, 26]
+    },
+    "core configuration register: <*>": {
+      "hist": [
+        {
+          "1": 89,
+          "10": 108,
+          "11": 25,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "2": 3,
+          "20": 158,
+          "4": 1,
+          "5": 1,
+          "7": 2,
+          "8": 3,
+          "9": 9
+        },
+        { "1": 15 }
+      ],
+      "lines": [4792, 0],
+      "windows": [402, 15]
+    },
+    "correctable error detected in EDRAM bank <*>": {
+      "hist": [{ "1": 1, "2": 23 }, { "2": 7 }],
+      "lines": [61, 0],
+      "windows": [24, 7]
+    },
+    "correctable error detected in directory <*>": {
+      "hist": [{ "2": 29 }, { "2": 2 }],
+      "lines": [62, 0],
+      "windows": [29, 2]
+    },
+    "correctable error.....<*>": {
+      "hist": [{ "1": 18 }, { "1": 7 }],
+      "lines": [25, 0],
+      "windows": [18, 7]
+    },
+    "critical input interrupt (unit=<*> bit=<*>): warning for torus <*> wire": {
+      "hist": [
+        {
+          "1": 130,
+          "10": 18,
+          "11": 2,
+          "12": 2,
+          "13": 2,
+          "19": 2,
+          "2": 72,
+          "20": 7,
+          "3": 58,
+          "4": 53,
+          "5": 65,
+          "6": 82,
+          "7": 89,
+          "8": 69,
+          "9": 39
+        },
+        { "1": 10, "10": 1, "11": 1, "2": 5, "3": 7, "4": 3, "5": 4, "8": 1 }
+      ],
+      "lines": [3535, 0],
+      "windows": [690, 32]
+    },
+    "critical input interrupt (unit=<*> bit=<*>): warning for torus <*> wire, suppressing further interrupts of same type": {
+      "hist": [
+        {
+          "1": 41,
+          "10": 14,
+          "11": 17,
+          "12": 18,
+          "13": 9,
+          "14": 12,
+          "15": 10,
+          "16": 3,
+          "2": 19,
+          "3": 14,
+          "4": 11,
+          "5": 4,
+          "6": 10,
+          "7": 8,
+          "8": 15,
+          "9": 15
+        },
+        { "1": 3, "3": 1, "5": 1 }
+      ],
+      "lines": [1593, 0],
+      "windows": [220, 5]
+    },
+    "critical input interrupt (unit=<*> bit=<*>): warning for tree <*> wire": {
+      "hist": [
+        {
+          "1": 135,
+          "2": 106,
+          "3": 103,
+          "4": 79,
+          "5": 48,
+          "6": 32,
+          "7": 6,
+          "8": 1
+        },
+        { "1": 5, "2": 2, "3": 3, "4": 1, "5": 1 }
+      ],
+      "lines": [1481, 0],
+      "windows": [510, 12]
+    },
+    "critical input interrupt (unit=<*> bit=<*>): warning for tree <*> wire, suppressing further interrupts of same type": {
+      "hist": [
+        {
+          "1": 26,
+          "10": 12,
+          "11": 4,
+          "12": 1,
+          "13": 2,
+          "2": 16,
+          "3": 9,
+          "4": 14,
+          "5": 27,
+          "6": 12,
+          "7": 17,
+          "8": 13,
+          "9": 11
+        },
+        { "3": 1, "4": 1 }
+      ],
+      "lines": [879, 0],
+      "windows": [164, 2]
+    },
+    "critical input interrupt enable...<*>": {
+      "hist": [
+        {
+          "1": 150,
+          "10": 109,
+          "11": 32,
+          "12": 2,
+          "17": 1,
+          "19": 1,
+          "2": 2,
+          "20": 142,
+          "4": 2,
+          "6": 1,
+          "8": 1,
+          "9": 9
+        },
+        { "1": 48, "2": 1 }
+      ],
+      "lines": [4649, 0],
+      "windows": [452, 49]
+    },
+    "d-cache flush parity error.......<*>": {
+      "hist": [{ "1": 121, "2": 1, "6": 1 }, { "1": 54 }],
+      "lines": [183, 0],
+      "windows": [123, 54]
+    },
+    "d-cache search parity error.......<*>": {
+      "hist": [{ "1": 114, "2": 1, "5": 1 }, { "1": 58 }],
+      "lines": [179, 0],
+      "windows": [116, 58]
+    },
+    "data TLB error interrupt": {
+      "hist": [
+        {},
+        {
+          "1": 260,
+          "10": 3,
+          "11": 4,
+          "19": 1,
+          "2": 24,
+          "20": 5252,
+          "3": 8,
+          "4": 1,
+          "5": 1,
+          "6": 3,
+          "8": 1
+        }
+      ],
+      "lines": [0, 105500],
+      "windows": [0, 5558]
+    },
+    "data address space................<*>": {
+      "hist": [
+        {
+          "1": 139,
+          "10": 105,
+          "11": 29,
+          "16": 1,
+          "19": 1,
+          "2": 1,
+          "20": 149,
+          "3": 1,
+          "4": 2,
+          "5": 2,
+          "7": 1,
+          "8": 1,
+          "9": 12
+        },
+        { "1": 16 }
+      ],
+      "lines": [4685, 0],
+      "windows": [444, 16]
+    },
+    "data cache flush parity error detected. attempting to correct": {
+      "hist": [{ "1": 31, "2": 5, "3": 1 }, { "1": 5 }],
+      "lines": [49, 0],
+      "windows": [37, 5]
+    },
+    "data cache search parity error detected. attempting to correct": {
+      "hist": [
+        { "1": 12, "15": 1, "18": 1, "19": 2, "2": 1, "20": 478, "8": 3 },
+        { "2": 1 }
+      ],
+      "lines": [9671, 0],
+      "windows": [498, 1]
+    },
+    "data read plb error...............<*>": {
+      "hist": [
+        { "1": 79, "2": 1, "6": 1 },
+        { "1": 79, "2": 1 }
+      ],
+      "lines": [168, 0],
+      "windows": [81, 80]
+    },
+    "data storage interrupt": {
+      "hist": [
+        { "1": 1 },
+        { "10": 109, "11": 6, "13": 1, "20": 2027, "4": 1, "8": 15, "9": 187 }
+      ],
+      "lines": [1, 43516],
+      "windows": [1, 2346]
+    },
+    "data store interrupt caused by dcbf.........<*>": {
+      "hist": [
+        {
+          "1": 6,
+          "10": 285,
+          "11": 50,
+          "12": 3,
+          "14": 1,
+          "15": 2,
+          "19": 1,
+          "2": 1,
+          "20": 131,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 4,
+          "9": 76
+        },
+        { "1": 3 }
+      ],
+      "lines": [6864, 0],
+      "windows": [563, 3]
+    },
+    "data store interrupt caused by icbi.........<*>": {
+      "hist": [
+        {
+          "1": 7,
+          "10": 281,
+          "11": 45,
+          "12": 2,
+          "15": 2,
+          "2": 1,
+          "20": 140,
+          "5": 2,
+          "7": 2,
+          "8": 5,
+          "9": 60
+        },
+        { "1": 2 }
+      ],
+      "lines": [6774, 0],
+      "windows": [547, 2]
+    },
+    "data write plb error..............<*>": {
+      "hist": [
+        { "1": 88, "2": 1, "3": 2 },
+        { "1": 74, "2": 1 }
+      ],
+      "lines": [172, 0],
+      "windows": [91, 75]
+    },
+    "dbcr0=<*> dbsr=<*> ccr0=<*>": {
+      "hist": [{ "1": 46 }, {}],
+      "lines": [46, 0],
+      "windows": [46, 0]
+    },
+    "ddr: Unable to steer rank=<*>, symbol=<*> - rank is already steering symbol <*>. Due to multiple symbols being over the correctable": {
+      "hist": [{ "1": 10, "2": 1 }, { "2": 2 }],
+      "lines": [16, 0],
+      "windows": [11, 2]
+    },
+    "ddr: Unable to steer rank=<*>, symbol=<*> - rank is already steering symbol <*>. Due to multiple symbols being over the correctable error threshold, consider replacing the card": {
+      "hist": [
+        { "1": 64, "2": 7, "3": 2, "4": 1, "6": 1, "7": 1 },
+        { "1": 11, "2": 2, "3": 1 }
+      ],
+      "lines": [119, 0],
+      "windows": [76, 14]
+    },
+    "ddr: activating redundant bit steering for next allocation: rank=<*> symbol=<*>": {
+      "hist": [
+        { "1": 123, "10": 1, "2": 20, "3": 11, "4": 6, "5": 2, "6": 3, "8": 1 },
+        { "1": 7, "2": 3, "3": 1, "4": 1 }
+      ],
+      "lines": [286, 0],
+      "windows": [167, 12]
+    },
+    "ddr: activating redundant bit steering: rank=<*> symbol=<*>": {
+      "hist": [
+        {
+          "1": 186,
+          "10": 3,
+          "11": 2,
+          "12": 1,
+          "13": 2,
+          "14": 4,
+          "2": 64,
+          "3": 26,
+          "4": 17,
+          "5": 6,
+          "6": 7,
+          "7": 6,
+          "8": 4,
+          "9": 4
+        },
+        { "1": 24, "12": 1, "2": 9, "3": 4, "4": 1, "5": 3, "7": 2 }
+      ],
+      "lines": [887, 0],
+      "windows": [332, 44]
+    },
+    "ddr: excessive soft failures, consider replacing the card": {
+      "hist": [
+        { "1": 16, "2": 1 },
+        { "1": 3, "2": 1, "3": 1 }
+      ],
+      "lines": [26, 0],
+      "windows": [17, 5]
+    },
+    "dear <*> (<*> RAS KERNEL INFO Kernel detected <*> integer alignment exceptions (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*>": {
+      "hist": [{ "2": 1 }, {}],
+      "lines": [2, 0],
+      "windows": [1, 0]
+    },
+    "debug interrupt enable............<*>": {
+      "hist": [
+        {
+          "1": 152,
+          "10": 91,
+          "11": 27,
+          "14": 1,
+          "15": 1,
+          "17": 1,
+          "19": 1,
+          "2": 3,
+          "20": 151,
+          "4": 1,
+          "5": 2,
+          "8": 1,
+          "9": 14
+        },
+        { "1": 15 }
+      ],
+      "lines": [4613, 0],
+      "windows": [446, 15]
+    },
+    "debug wait enable.................<*>": {
+      "hist": [
+        {
+          "1": 158,
+          "10": 96,
+          "11": 27,
+          "19": 1,
+          "2": 5,
+          "20": 148,
+          "3": 2,
+          "4": 2,
+          "5": 1,
+          "6": 1,
+          "7": 2,
+          "8": 2,
+          "9": 15
+        },
+        { "1": 17 }
+      ],
+      "lines": [4611, 0],
+      "windows": [460, 17]
+    },
+    "disable all access to cache directory....<*>": {
+      "hist": [{ "1": 34 }, {}],
+      "lines": [34, 0],
+      "windows": [34, 0]
+    },
+    "disable apu instruction broadcast........<*>": {
+      "hist": [
+        {
+          "1": 119,
+          "10": 98,
+          "11": 28,
+          "12": 1,
+          "14": 1,
+          "17": 1,
+          "2": 1,
+          "20": 7,
+          "3": 2,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "9": 9
+        },
+        { "1": 24 }
+      ],
+      "lines": [1731, 0],
+      "windows": [273, 24]
+    },
+    "disable flagging of DDR UE's as major internal error.<*>": {
+      "hist": [{ "1": 34 }, {}],
+      "lines": [34, 0],
+      "windows": [34, 0]
+    },
+    "disable speculative access...............<*>": {
+      "hist": [{ "1": 35 }, {}],
+      "lines": [35, 0],
+      "windows": [35, 0]
+    },
+    "disable store gathering..................<*>": {
+      "hist": [
+        {
+          "1": 127,
+          "10": 97,
+          "11": 33,
+          "15": 1,
+          "2": 1,
+          "20": 142,
+          "4": 2,
+          "5": 1,
+          "6": 1,
+          "7": 2,
+          "8": 4,
+          "9": 18
+        },
+        { "1": 20 }
+      ],
+      "lines": [4564, 0],
+      "windows": [429, 20]
+    },
+    "disable trace broadcast..................<*>": {
+      "hist": [
+        {
+          "1": 114,
+          "10": 111,
+          "11": 29,
+          "12": 2,
+          "16": 1,
+          "19": 2,
+          "2": 1,
+          "20": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "7": 1,
+          "9": 6
+        },
+        { "1": 22 }
+      ],
+      "lines": [1738, 0],
+      "windows": [271, 22]
+    },
+    "disable write lines <*>..................<*>": {
+      "hist": [{ "1": 34 }, {}],
+      "lines": [34, 0],
+      "windows": [34, 0]
+    },
+    "divide-by-zero exception.................<*>": {
+      "hist": [{ "1": 50 }, {}],
+      "lines": [50, 0],
+      "windows": [50, 0]
+    },
+    "enable divide-by-zero exceptions.........<*>": {
+      "hist": [{ "1": 21 }, { "1": 22 }],
+      "lines": [43, 0],
+      "windows": [21, 22]
+    },
+    "enable inexact exceptions................<*>": {
+      "hist": [{ "1": 17 }, { "1": 25 }],
+      "lines": [42, 0],
+      "windows": [17, 25]
+    },
+    "enable invalid operation exceptions......<*>": {
+      "hist": [{ "1": 29 }, { "1": 15 }],
+      "lines": [44, 0],
+      "windows": [29, 15]
+    },
+    "enable non-IEEE mode.....................<*>": {
+      "hist": [{ "1": 16 }, { "1": 25 }],
+      "lines": [41, 0],
+      "windows": [16, 25]
+    },
+    "enable overflow exceptions...............<*>": {
+      "hist": [{ "1": 27 }, { "1": 16 }],
+      "lines": [43, 0],
+      "windows": [27, 16]
+    },
+    "enable underflow exceptions..............<*>": {
+      "hist": [{ "1": 23 }, { "1": 19 }],
+      "lines": [42, 0],
+      "windows": [23, 19]
+    },
+    "enabled exception summary................<*>": {
+      "hist": [{ "1": 48 }, {}],
+      "lines": [48, 0],
+      "windows": [48, 0]
+    },
+    "error threshold, consider replacing the card": {
+      "hist": [{ "1": 10, "2": 1 }, { "2": 2 }],
+      "lines": [16, 0],
+      "windows": [11, 2]
+    },
+    "exception summary........................<*>": {
+      "hist": [{ "1": 48 }, {}],
+      "lines": [48, 0],
+      "windows": [48, 0]
+    },
+    "exception syndrome register: <*>": {
+      "hist": [
+        {
+          "1": 6,
+          "10": 308,
+          "11": 64,
+          "12": 1,
+          "18": 1,
+          "19": 9,
+          "20": 424,
+          "5": 1,
+          "7": 1,
+          "8": 4,
+          "9": 46
+        },
+        { "1": 3, "16": 1 }
+      ],
+      "lines": [12948, 0],
+      "windows": [865, 4]
+    },
+    "external input interrupt (unit=<*> bit=<*>): 1M tree receiver <*> in resynch mode": {
+      "hist": [{}, { "1": 1 }],
+      "lines": [1, 0],
+      "windows": [0, 1]
+    },
+    "external input interrupt (unit=<*> bit=<*>): number of corrected SRAM errors has exceeded threshold": {
+      "hist": [{ "1": 8, "2": 5 }, { "1": 1 }],
+      "lines": [19, 0],
+      "windows": [13, 1]
+    },
+    "external input interrupt (unit=<*> bit=<*>): number of corrected SRAM errors has exceeded threshold, suppressing further interrupts of same type": {
+      "hist": [{ "1": 18, "2": 4, "3": 1, "4": 1 }, { "1": 1 }],
+      "lines": [34, 0],
+      "windows": [24, 1]
+    },
+    "external input interrupt (unit=<*> bit=<*>): torus sender <*> retransmission error was corrected": {
+      "hist": [
+        {
+          "1": 4,
+          "10": 1,
+          "15": 1,
+          "17": 1,
+          "18": 1,
+          "19": 1,
+          "2": 1,
+          "20": 9,
+          "5": 1,
+          "6": 1,
+          "9": 2
+        },
+        {
+          "1": 12,
+          "10": 4,
+          "11": 2,
+          "12": 3,
+          "13": 2,
+          "14": 5,
+          "15": 1,
+          "16": 5,
+          "18": 1,
+          "19": 2,
+          "2": 8,
+          "4": 1,
+          "5": 2,
+          "6": 2,
+          "7": 2,
+          "8": 1
+        }
+      ],
+      "lines": [715, 0],
+      "windows": [23, 53]
+    },
+    "external input interrupt (unit=<*> bit=<*>): uncorrectable torus error": {
+      "hist": [{}, { "1": 2, "5": 1 }],
+      "lines": [0, 7],
+      "windows": [0, 3]
+    },
+    "external input interrupt enable...<*>": {
+      "hist": [
+        {
+          "1": 157,
+          "10": 92,
+          "11": 27,
+          "12": 1,
+          "13": 2,
+          "2": 5,
+          "20": 146,
+          "3": 1,
+          "8": 1,
+          "9": 12
+        },
+        { "1": 40 }
+      ],
+      "lines": [4501, 0],
+      "windows": [444, 40]
+    },
+    "floating point instr. enabled.....<*>": {
+      "hist": [
+        {
+          "1": 157,
+          "10": 209,
+          "11": 36,
+          "12": 3,
+          "13": 1,
+          "17": 2,
+          "19": 1,
+          "2": 3,
+          "20": 65,
+          "4": 1,
+          "5": 1,
+          "7": 1,
+          "8": 1,
+          "9": 51
+        },
+        { "1": 26 }
+      ],
+      "lines": [4560, 0],
+      "windows": [532, 26]
+    },
+    "floating point operation....................<*>": {
+      "hist": [
+        {
+          "1": 6,
+          "10": 304,
+          "11": 46,
+          "12": 4,
+          "14": 2,
+          "18": 1,
+          "19": 1,
+          "2": 1,
+          "20": 142,
+          "4": 1,
+          "5": 2,
+          "8": 2,
+          "9": 52
+        },
+        { "1": 4 }
+      ],
+      "lines": [7009, 0],
+      "windows": [564, 4]
+    },
+    "floating pt ex mode <*> enable......<*>": {
+      "hist": [
+        {
+          "1": 85,
+          "10": 187,
+          "11": 68,
+          "12": 2,
+          "13": 1,
+          "15": 1,
+          "17": 1,
+          "19": 1,
+          "2": 110,
+          "20": 241,
+          "4": 5,
+          "7": 4,
+          "8": 1,
+          "9": 20
+        },
+        { "1": 8, "10": 45, "11": 4, "18": 1, "2": 10, "9": 8 }
+      ],
+      "lines": [8679, 0],
+      "windows": [727, 76]
+    },
+    "force load/store alignment...............<*>": {
+      "hist": [
+        {
+          "1": 102,
+          "10": 100,
+          "11": 22,
+          "17": 1,
+          "2": 1,
+          "20": 1,
+          "5": 2,
+          "7": 4,
+          "8": 2,
+          "9": 14
+        },
+        { "1": 30 }
+      ],
+      "lines": [1593, 0],
+      "windows": [249, 30]
+    },
+    "fraction inexact.........................<*>": {
+      "hist": [{ "1": 52 }, {}],
+      "lines": [52, 0],
+      "windows": [52, 0]
+    },
+    "fraction rounded.........................<*>": {
+      "hist": [{ "1": 53 }, {}],
+      "lines": [53, 0],
+      "windows": [53, 0]
+    },
+    "general purpose registers:": {
+      "hist": [
+        {
+          "1": 29,
+          "10": 103,
+          "11": 23,
+          "12": 1,
+          "13": 1,
+          "19": 1,
+          "2": 1,
+          "20": 4,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "9": 12
+        },
+        { "1": 42, "2": 1 }
+      ],
+      "lines": [1602, 0],
+      "windows": [178, 43]
+    },
+    "generating core.<*>": {
+      "hist": [
+        {
+          "1": 86,
+          "10": 533,
+          "11": 101,
+          "12": 60,
+          "13": 42,
+          "14": 88,
+          "15": 64,
+          "16": 64,
+          "17": 53,
+          "18": 115,
+          "19": 206,
+          "2": 93,
+          "20": 58490,
+          "3": 43,
+          "4": 82,
+          "5": 76,
+          "6": 74,
+          "7": 59,
+          "8": 78,
+          "9": 94
+        },
+        {
+          "1": 2,
+          "10": 4,
+          "12": 1,
+          "13": 1,
+          "14": 2,
+          "17": 6,
+          "18": 22,
+          "19": 241,
+          "2": 3,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 5,
+          "9": 1
+        }
+      ],
+      "lines": [1196285, 0],
+      "windows": [60501, 294]
+    },
+    "guaranteed data cache block touch........<*>": {
+      "hist": [
+        {
+          "1": 106,
+          "10": 86,
+          "11": 23,
+          "12": 2,
+          "19": 2,
+          "2": 3,
+          "20": 4,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "9": 14
+        },
+        { "1": 27 }
+      ],
+      "lines": [1538, 0],
+      "windows": [244, 27]
+    },
+    "guaranteed instruction cache block touch.<*>": {
+      "hist": [
+        {
+          "1": 110,
+          "10": 90,
+          "11": 31,
+          "2": 1,
+          "20": 2,
+          "3": 1,
+          "4": 3,
+          "5": 2,
+          "7": 1,
+          "8": 1,
+          "9": 9
+        },
+        { "1": 24 }
+      ],
+      "lines": [1538, 0],
+      "windows": [251, 24]
+    },
+    "i-cache parity error..............<*>": {
+      "hist": [{ "1": 106, "2": 1, "6": 1 }, { "1": 66 }],
+      "lines": [180, 0],
+      "windows": [108, 66]
+    },
+    "iar <*> dear <*>": {
+      "hist": [
+        {
+          "1": 192,
+          "10": 239,
+          "11": 302,
+          "12": 150,
+          "13": 300,
+          "14": 193,
+          "15": 48,
+          "16": 34,
+          "17": 20,
+          "18": 69,
+          "19": 25,
+          "2": 146,
+          "20": 14534,
+          "3": 105,
+          "4": 73,
+          "5": 35,
+          "6": 70,
+          "7": 46,
+          "8": 91,
+          "9": 163
+        },
+        {}
+      ],
+      "lines": [312318, 0],
+      "windows": [16835, 0]
+    },
+    "icache prefetch depth....................<*>": {
+      "hist": [
+        {
+          "1": 94,
+          "10": 97,
+          "11": 22,
+          "15": 1,
+          "16": 1,
+          "19": 1,
+          "2": 1,
+          "20": 5,
+          "3": 1,
+          "5": 1,
+          "6": 1,
+          "7": 2,
+          "8": 1,
+          "9": 14
+        },
+        { "1": 34 }
+      ],
+      "lines": [1654, 0],
+      "windows": [242, 34]
+    },
+    "idoproxy communication failure: socket closed": {
+      "hist": [{}, { "1": 8, "2": 1, "4": 1 }],
+      "lines": [0, 14],
+      "windows": [0, 10]
+    },
+    "idoproxy exited normally with exit code <*>": {
+      "hist": [{ "1": 1 }, {}],
+      "lines": [1, 0],
+      "windows": [1, 0]
+    },
+    "idoproxydb has been started: $Name: <*> $ Input parameters: <*>": {
+      "hist": [
+        { "1": 32, "2": 7, "4": 1 },
+        { "1": 14, "2": 2 }
+      ],
+      "lines": [68, 0],
+      "windows": [40, 16]
+    },
+    "idoproxydb hit ASSERT condition: ASSERT expression=<*> Source file=<*> Source line=<*> Function=<*>": {
+      "hist": [
+        {
+          "1": 3,
+          "10": 6,
+          "11": 1,
+          "12": 16,
+          "13": 14,
+          "14": 46,
+          "15": 54,
+          "16": 79,
+          "17": 50,
+          "18": 22,
+          "19": 14,
+          "20": 2681,
+          "3": 2,
+          "4": 10,
+          "5": 7,
+          "6": 19,
+          "7": 7,
+          "8": 9,
+          "9": 4
+        },
+        { "1": 1 }
+      ],
+      "lines": [58651, 0],
+      "windows": [3044, 1]
+    },
+    "imprecise machine check...........<*>": {
+      "hist": [{ "1": 128, "2": 1, "6": 1 }, { "1": 50 }],
+      "lines": [186, 0],
+      "windows": [130, 50]
+    },
+    "inexact exception........................<*>": {
+      "hist": [{ "1": 50 }, {}],
+      "lines": [50, 0],
+      "windows": [50, 0]
+    },
+    "instance of a correctable ddr. RAS KERNEL INFO <*> microseconds spent in the rbs signal handler during <*> calls. <*> microseconds was the maximum time for a single instance of a correctable ddr.": {
+      "hist": [{ "1": 2, "2": 1 }, {}],
+      "lines": [4, 0],
+      "windows": [3, 0]
+    },
+    "instruction address space.........<*>": {
+      "hist": [
+        {
+          "1": 142,
+          "10": 96,
+          "11": 24,
+          "12": 2,
+          "13": 2,
+          "16": 1,
+          "2": 1,
+          "20": 147,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "7": 1,
+          "9": 15
+        },
+        { "1": 13 }
+      ],
+      "lines": [4541, 0],
+      "windows": [434, 13]
+    },
+    "instruction address: <*>": {
+      "hist": [
+        {
+          "1": 57,
+          "10": 114,
+          "11": 5,
+          "12": 1,
+          "14": 2,
+          "15": 1,
+          "18": 1,
+          "19": 8,
+          "2": 3,
+          "20": 1502,
+          "4": 1,
+          "5": 1,
+          "7": 4,
+          "8": 2,
+          "9": 55
+        },
+        {
+          "1": 106,
+          "10": 109,
+          "11": 186,
+          "12": 15,
+          "2": 3,
+          "3": 2,
+          "6": 1,
+          "7": 1,
+          "9": 6
+        }
+      ],
+      "lines": [35572, 0],
+      "windows": [1757, 429]
+    },
+    "instruction cache parity error corrected": {
+      "hist": [
+        {
+          "1": 174,
+          "10": 7,
+          "11": 8,
+          "12": 5,
+          "13": 9,
+          "14": 8,
+          "15": 8,
+          "16": 4,
+          "17": 10,
+          "18": 12,
+          "19": 30,
+          "2": 45,
+          "20": 3636,
+          "3": 26,
+          "4": 10,
+          "5": 11,
+          "6": 13,
+          "7": 12,
+          "8": 7,
+          "9": 7
+        },
+        {
+          "1": 24,
+          "10": 1,
+          "11": 1,
+          "15": 3,
+          "16": 2,
+          "17": 1,
+          "2": 4,
+          "3": 3,
+          "4": 2,
+          "5": 2,
+          "7": 1,
+          "8": 1
+        }
+      ],
+      "lines": [75214, 0],
+      "windows": [4042, 45]
+    },
+    "instruction plb error.............<*>": {
+      "hist": [
+        { "1": 69, "2": 1, "6": 1 },
+        { "1": 83, "2": 1 }
+      ],
+      "lines": [162, 0],
+      "windows": [71, 84]
+    },
+    "interrupt threshold...<*>": {
+      "hist": [
+        { "1": 4, "2": 3 },
+        { "1": 4, "2": 20 }
+      ],
+      "lines": [54, 0],
+      "windows": [7, 24]
+    },
+    "invalid (<*>)........................<*>": {
+      "hist": [{ "1": 4, "2": 7, "3": 3, "4": 45 }, {}],
+      "lines": [207, 0],
+      "windows": [59, 0]
+    },
+    "invalid operation exception (int cnvt)...<*>": {
+      "hist": [{ "1": 32 }, { "1": 13 }],
+      "lines": [45, 0],
+      "windows": [32, 13]
+    },
+    "invalid operation exception (software)...<*>": {
+      "hist": [{ "1": 39 }, { "1": 8 }],
+      "lines": [47, 0],
+      "windows": [39, 8]
+    },
+    "invalid operation exception (sqrt).......<*>": {
+      "hist": [{ "1": 36 }, { "1": 10 }],
+      "lines": [46, 0],
+      "windows": [36, 10]
+    },
+    "invalid operation exception summary......<*>": {
+      "hist": [{ "1": 48 }, {}],
+      "lines": [48, 0],
+      "windows": [48, 0]
+    },
+    "job <*> timed out. Block freed.": {
+      "hist": [
+        { "1": 96, "2": 8, "3": 1, "4": 1, "6": 1 },
+        { "1": 37, "2": 5 }
+      ],
+      "lines": [172, 0],
+      "windows": [107, 42]
+    },
+    "kernel panic": {
+      "hist": [{}, { "1": 4, "2": 1, "3": 1, "4": 1 }],
+      "lines": [0, 13],
+      "windows": [0, 7]
+    },
+    "lr:<*> cr:<*> xer:<*> ctr:<*>": {
+      "hist": [
+        { "1": 14, "10": 88, "11": 25, "13": 1, "20": 6, "4": 1, "9": 16 },
+        { "1": 58, "2": 2 }
+      ],
+      "lines": [1512, 0],
+      "windows": [151, 60]
+    },
+    "machine check enable..............<*>": {
+      "hist": [
+        {
+          "1": 163,
+          "10": 251,
+          "11": 58,
+          "12": 1,
+          "16": 1,
+          "19": 1,
+          "2": 5,
+          "20": 6,
+          "3": 1,
+          "4": 2,
+          "5": 2,
+          "6": 1,
+          "9": 67
+        },
+        { "1": 20, "10": 21, "11": 4, "9": 5 }
+      ],
+      "lines": [4437, 0],
+      "windows": [559, 50]
+    },
+    "machine check interrupt": {
+      "hist": [{}, { "1": 73, "2": 1 }],
+      "lines": [0, 75],
+      "windows": [0, 74]
+    },
+    "machine check interrupt (bit=<*>): L2 DCU read error": {
+      "hist": [{}, { "1": 1 }],
+      "lines": [0, 1],
+      "windows": [0, 1]
+    },
+    "machine check interrupt (bit=<*>): L2 dcache unit read return parity error": {
+      "hist": [{}, { "1": 3 }],
+      "lines": [0, 3],
+      "windows": [0, 3]
+    },
+    "machine check interrupt (bit=<*>): L3 major internal error": {
+      "hist": [{}, { "1": 23, "2": 1, "6": 1 }],
+      "lines": [0, 31],
+      "windows": [0, 25]
+    },
+    "machine check status register: <*>": {
+      "hist": [
+        { "1": 38, "2": 1 },
+        { "1": 81, "2": 1, "6": 1 }
+      ],
+      "lines": [129, 0],
+      "windows": [39, 83]
+    },
+    "machine check: i-fetch......................<*>": {
+      "hist": [
+        {
+          "1": 7,
+          "10": 220,
+          "11": 34,
+          "12": 4,
+          "13": 3,
+          "14": 1,
+          "18": 1,
+          "19": 5,
+          "2": 2,
+          "20": 465,
+          "6": 1,
+          "7": 1,
+          "8": 3,
+          "9": 46
+        },
+        { "1": 3 }
+      ],
+      "lines": [12553, 0],
+      "windows": [793, 3]
+    },
+    "machine state register: <*>": {
+      "hist": [
+        {
+          "1": 109,
+          "10": 202,
+          "11": 38,
+          "12": 2,
+          "15": 1,
+          "16": 1,
+          "17": 2,
+          "2": 2,
+          "20": 145,
+          "4": 2,
+          "5": 3,
+          "7": 1,
+          "9": 34
+        },
+        { "1": 39, "2": 3 }
+      ],
+      "lines": [5921, 0],
+      "windows": [542, 42]
+    },
+    "mask..................<*>": {
+      "hist": [{ "1": 14 }, { "1": 12 }],
+      "lines": [26, 0],
+      "windows": [14, 12]
+    },
+    "max number of outstanding prefetches.....<*>": {
+      "hist": [{ "1": 36 }, {}],
+      "lines": [36, 0],
+      "windows": [36, 0]
+    },
+    "max time in a cr RAS KERNEL INFO <*> total interrupts. <*> critical input interrupts. <*> microseconds total spent on critical input interrupts, <*> microseconds max time in a critical input interrupt.": {
+      "hist": [{ "1": 3 }, {}],
+      "lines": [3, 0],
+      "windows": [3, 0]
+    },
+    "memory and bus summary...........................<*>": {
+      "hist": [{ "1": 1 }, { "1": 27 }],
+      "lines": [28, 0],
+      "windows": [1, 27]
+    },
+    "memory manager / command manager address parity..<*>": {
+      "hist": [{ "1": 12 }, { "1": 12 }],
+      "lines": [24, 0],
+      "windows": [12, 12]
+    },
+    "memory manager RMW buffer parity.................<*>": {
+      "hist": [{ "1": 6 }, { "1": 20 }],
+      "lines": [26, 0],
+      "windows": [6, 20]
+    },
+    "memory manager address error.....................<*>": {
+      "hist": [{ "1": 6 }, { "1": 21 }],
+      "lines": [27, 0],
+      "windows": [6, 21]
+    },
+    "memory manager address parity error..............<*>": {
+      "hist": [{ "1": 3 }, { "1": 22 }],
+      "lines": [25, 0],
+      "windows": [3, 22]
+    },
+    "memory manager miscompare........................<*>": {
+      "hist": [{ "1": 4 }, { "1": 21 }],
+      "lines": [25, 0],
+      "windows": [4, 21]
+    },
+    "memory manager refresh contention................<*>": {
+      "hist": [{ "1": 8 }, { "1": 17 }],
+      "lines": [25, 0],
+      "windows": [8, 17]
+    },
+    "memory manager refresh counter timeout...........<*>": {
+      "hist": [{ "1": 7 }, { "1": 19 }],
+      "lines": [26, 0],
+      "windows": [7, 19]
+    },
+    "memory manager store buffer parity...............<*>": {
+      "hist": [{ "1": 6 }, { "1": 20 }],
+      "lines": [26, 0],
+      "windows": [6, 20]
+    },
+    "memory manager strobe gate.......................<*>": {
+      "hist": [{ "1": 2 }, { "1": 23 }],
+      "lines": [25, 0],
+      "windows": [2, 23]
+    },
+    "memory manager uncorrectable error...............<*>": {
+      "hist": [{ "1": 2 }, { "1": 26 }],
+      "lines": [28, 0],
+      "windows": [2, 26]
+    },
+    "minus denormalized number................<*>": {
+      "hist": [{ "1": 50 }, {}],
+      "lines": [50, 0],
+      "windows": [50, 0]
+    },
+    "minus inf................................<*>": {
+      "hist": [{ "1": 52 }, {}],
+      "lines": [52, 0],
+      "windows": [52, 0]
+    },
+    "minus normalized number..................<*>": {
+      "hist": [{ "1": 51 }, {}],
+      "lines": [51, 0],
+      "windows": [51, 0]
+    },
+    "miscompare............<*>": {
+      "hist": [{ "1": 17 }, { "1": 10 }],
+      "lines": [27, 0],
+      "windows": [17, 10]
+    },
+    "mmcs_db_server has been started: ./mmcs_db_server --useDatabase <*> --dbproperties <*> --iolog <*> --reconnect-blocks <*> --shutdown-timeout <*>": {
+      "hist": [
+        { "1": 23, "2": 3, "4": 2 },
+        { "1": 13, "2": 1, "3": 1 }
+      ],
+      "lines": [55, 0],
+      "windows": [28, 15]
+    },
+    "monitor caught <*>: while executing <*> caught <*>: Broken pipe and is stopping": {
+      "hist": [{ "20": 9, "6": 1 }, {}],
+      "lines": [186, 0],
+      "windows": [10, 0]
+    },
+    "msr=<*> dear=<*> esr=<*> fpscr=<*>": {
+      "hist": [{ "1": 47 }, {}],
+      "lines": [47, 0],
+      "windows": [47, 0]
+    },
+    "no ethernet link": {
+      "hist": [{}, { "1": 3, "5": 1 }],
+      "lines": [0, 8],
+      "windows": [0, 4]
+    },
+    "number of correctable errors detected in L3 EDRAMs........<*>": {
+      "hist": [{ "1": 4 }, { "1": 21 }],
+      "lines": [25, 0],
+      "windows": [4, 21]
+    },
+    "number of correctable errors detected in L3 directories...<*>": {
+      "hist": [{ "1": 8 }, { "1": 19 }],
+      "lines": [27, 0],
+      "windows": [8, 19]
+    },
+    "number of lines with parity errors written to L3 EDRAMs...<*>": {
+      "hist": [{ "1": 3 }, { "1": 24 }],
+      "lines": [27, 0],
+      "windows": [3, 24]
+    },
+    "parity error in bank <*>.........................<*>": {
+      "hist": [
+        { "1": 2, "2": 18 },
+        { "1": 2, "2": 10 }
+      ],
+      "lines": [60, 0],
+      "windows": [20, 12]
+    },
+    "parity error in read queue <*>...................<*>": {
+      "hist": [{ "1": 1, "2": 12 }, { "2": 18 }],
+      "lines": [61, 0],
+      "windows": [13, 18]
+    },
+    "parity error.......<*>": {
+      "hist": [{}, { "1": 1 }],
+      "lines": [1, 0],
+      "windows": [0, 1]
+    },
+    "plus denormalized number.................<*>": {
+      "hist": [{ "1": 48 }, {}],
+      "lines": [48, 0],
+      "windows": [48, 0]
+    },
+    "plus infinity............................<*>": {
+      "hist": [{ "1": 43 }, { "1": 6 }],
+      "lines": [49, 0],
+      "windows": [43, 6]
+    },
+    "plus normalized number...................<*>": {
+      "hist": [{ "1": 46 }, { "1": 3 }],
+      "lines": [49, 0],
+      "windows": [46, 3]
+    },
+    "plus zero................................<*>": {
+      "hist": [{ "1": 49 }, {}],
+      "lines": [49, 0],
+      "windows": [49, 0]
+    },
+    "power module status fault detected on node card. status registers are: <*>": {
+      "hist": [{}, { "1": 1 }],
+      "lines": [0, 1],
+      "windows": [0, 1]
+    },
+    "prefetch depth for core <*>................<*>": {
+      "hist": [{ "1": 6, "2": 32 }, {}],
+      "lines": [70, 0],
+      "windows": [38, 0]
+    },
+    "problem state (<*>=sup,<*>=usr).......<*>": {
+      "hist": [
+        {
+          "1": 157,
+          "10": 95,
+          "11": 27,
+          "12": 2,
+          "15": 1,
+          "2": 3,
+          "20": 147,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 3,
+          "9": 13
+        },
+        { "1": 29 }
+      ],
+      "lines": [4574, 0],
+      "windows": [452, 29]
+    },
+    "program interrupt": {
+      "hist": [
+        { "1": 1, "10": 257, "3": 1, "6": 2, "7": 1, "9": 1 },
+        { "1": 2 }
+      ],
+      "lines": [2602, 2],
+      "windows": [263, 2]
+    },
+    "program interrupt: fp compare...............<*>": {
+      "hist": [
+        {
+          "1": 9,
+          "10": 308,
+          "11": 39,
+          "12": 3,
+          "15": 1,
+          "2": 1,
+          "20": 72,
+          "5": 1,
+          "6": 1,
+          "8": 3,
+          "9": 76
+        },
+        { "1": 2 }
+      ],
+      "lines": [5732, 0],
+      "windows": [514, 2]
+    },
+    "program interrupt: fp cr field .............<*>": {
+      "hist": [
+        {
+          "1": 9,
+          "10": 286,
+          "11": 39,
+          "12": 1,
+          "13": 2,
+          "14": 3,
+          "15": 1,
+          "2": 1,
+          "20": 73,
+          "8": 2,
+          "9": 55
+        },
+        { "1": 2 }
+      ],
+      "lines": [5368, 0],
+      "windows": [472, 2]
+    },
+    "program interrupt: fp cr update.............<*>": {
+      "hist": [
+        {
+          "1": 7,
+          "10": 283,
+          "11": 49,
+          "12": 4,
+          "15": 1,
+          "2": 2,
+          "20": 77,
+          "3": 1,
+          "5": 1,
+          "8": 2,
+          "9": 79
+        },
+        { "1": 3 }
+      ],
+      "lines": [5721, 0],
+      "windows": [506, 3]
+    },
+    "program interrupt: illegal instruction......<*>": {
+      "hist": [
+        {
+          "1": 6,
+          "10": 195,
+          "11": 24,
+          "12": 1,
+          "14": 2,
+          "15": 1,
+          "19": 5,
+          "2": 1,
+          "20": 335,
+          "4": 1,
+          "8": 2,
+          "9": 45
+        },
+        { "1": 3 }
+      ],
+      "lines": [9500, 0],
+      "windows": [618, 3]
+    },
+    "program interrupt: imprecise exception......<*>": {
+      "hist": [
+        {
+          "1": 7,
+          "10": 337,
+          "11": 33,
+          "12": 4,
+          "13": 1,
+          "15": 1,
+          "2": 1,
+          "20": 74,
+          "3": 1,
+          "6": 1,
+          "7": 1,
+          "8": 3,
+          "9": 56
+        },
+        { "1": 3 }
+      ],
+      "lines": [5845, 0],
+      "windows": [520, 3]
+    },
+    "program interrupt: privileged instruction...<*>": {
+      "hist": [
+        {
+          "1": 6,
+          "10": 259,
+          "11": 53,
+          "12": 2,
+          "14": 1,
+          "16": 2,
+          "17": 2,
+          "18": 1,
+          "19": 2,
+          "2": 1,
+          "20": 157,
+          "4": 1,
+          "5": 1,
+          "8": 1,
+          "9": 58
+        },
+        { "1": 3 }
+      ],
+      "lines": [7023, 0],
+      "windows": [547, 3]
+    },
+    "program interrupt: trap instruction.........<*>": {
+      "hist": [
+        {
+          "1": 7,
+          "10": 335,
+          "11": 35,
+          "12": 3,
+          "15": 1,
+          "17": 2,
+          "2": 1,
+          "20": 138,
+          "8": 1,
+          "9": 45
+        },
+        { "1": 3 }
+      ],
+      "lines": [7005, 0],
+      "windows": [568, 3]
+    },
+    "program interrupt: unimplemented operation..<*>": {
+      "hist": [
+        {
+          "1": 10,
+          "10": 289,
+          "11": 54,
+          "12": 3,
+          "13": 1,
+          "15": 1,
+          "16": 2,
+          "20": 72,
+          "5": 1,
+          "6": 1,
+          "8": 1,
+          "9": 74
+        },
+        { "1": 3 }
+      ],
+      "lines": [5718, 0],
+      "windows": [509, 3]
+    },
+    "quiet <*>................................<*>": {
+      "hist": [{ "1": 52 }, {}],
+      "lines": [52, 0],
+      "windows": [52, 0]
+    },
+    "qw trapped............<*>": {
+      "hist": [{ "1": 19 }, { "1": 7 }],
+      "lines": [26, 0],
+      "windows": [19, 7]
+    },
+    "regctl scancom interface.........................<*>": {
+      "hist": [{ "1": 12 }, { "1": 12 }],
+      "lines": [24, 0],
+      "windows": [12, 12]
+    },
+    "reserved.................................<*>": {
+      "hist": [{ "1": 39 }, { "1": 8 }],
+      "lines": [47, 0],
+      "windows": [39, 8]
+    },
+    "round nearest............................<*>": {
+      "hist": [{ "1": 10 }, { "1": 28 }],
+      "lines": [38, 0],
+      "windows": [10, 28]
+    },
+    "round toward +infinity...................<*>": {
+      "hist": [{ "1": 8 }, { "1": 31 }],
+      "lines": [39, 0],
+      "windows": [8, 31]
+    },
+    "round toward -infinity...................<*>": {
+      "hist": [{ "1": 5 }, { "1": 32 }],
+      "lines": [37, 0],
+      "windows": [5, 32]
+    },
+    "round toward zero...................<*>": {
+      "hist": [{ "1": 10 }, { "1": 30 }],
+      "lines": [40, 0],
+      "windows": [10, 30]
+    },
+    "rror threshold, consider replacing the card": {
+      "hist": [{ "1": 10 }, { "1": 3 }],
+      "lines": [13, 0],
+      "windows": [10, 3]
+    },
+    "rts internal error": {
+      "hist": [
+        {
+          "1": 1,
+          "10": 106,
+          "11": 32,
+          "19": 1,
+          "2": 1,
+          "7": 1,
+          "8": 1,
+          "9": 9
+        },
+        { "1": 14, "16": 1, "2": 1, "4": 1, "6": 1, "7": 1 }
+      ],
+      "lines": [1579, 0],
+      "windows": [152, 19]
+    },
+    "rts panic! - stopping execution": {
+      "hist": [
+        {},
+        {
+          "1": 126,
+          "10": 71,
+          "11": 15,
+          "12": 3,
+          "13": 2,
+          "14": 4,
+          "15": 1,
+          "16": 1,
+          "17": 3,
+          "18": 2,
+          "19": 1,
+          "2": 14,
+          "20": 26,
+          "3": 5,
+          "4": 5,
+          "5": 1,
+          "6": 6,
+          "7": 4,
+          "8": 1,
+          "9": 13
+        }
+      ],
+      "lines": [0, 2033],
+      "windows": [0, 304]
+    },
+    "rts tree/torus link training failed: wanted: <*> got: <*>": {
+      "hist": [{ "20": 18 }, { "1": 4, "16": 1, "2": 1 }],
+      "lines": [382, 0],
+      "windows": [18, 6]
+    },
+    "rts: bad message header: cpu <*> invalid (softheader=<*>) PSR0=<*> PSR1=<*> PRXF=<*> PIXF=<*>": {
+      "hist": [
+        {
+          "10": 2,
+          "11": 1,
+          "12": 4,
+          "13": 1,
+          "14": 1,
+          "15": 1,
+          "16": 1,
+          "17": 1,
+          "18": 1,
+          "19": 2,
+          "4": 1,
+          "7": 1,
+          "9": 2
+        },
+        {
+          "1": 4,
+          "11": 1,
+          "12": 1,
+          "2": 5,
+          "3": 3,
+          "4": 1,
+          "5": 2,
+          "6": 3,
+          "7": 1,
+          "8": 2
+        }
+      ],
+      "lines": [340, 0],
+      "windows": [19, 23]
+    },
+    "rts: bad message header: expecting type <*> instead of type <*> (softheader=<*>) PSR0=<*> PSR1=<*> PRXF=<*> PIXF=<*>": {
+      "hist": [
+        {
+          "1": 8,
+          "10": 4,
+          "11": 7,
+          "12": 2,
+          "14": 1,
+          "17": 2,
+          "2": 3,
+          "20": 21,
+          "4": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        },
+        { "1": 4, "2": 3 }
+      ],
+      "lines": [661, 0],
+      "windows": [52, 7]
+    },
+    "rts: bad message header: index <*> greater than total <*> (softheader=<*>) PSR0=<*> PSR1=<*> PRXF=<*> PIXF=<*>": {
+      "hist": [
+        { "1": 2, "10": 1, "2": 2, "4": 2, "5": 2, "6": 1, "7": 4, "9": 2 },
+        { "1": 2, "10": 1, "2": 7, "3": 1, "6": 1, "7": 2 }
+      ],
+      "lines": [135, 0],
+      "windows": [16, 14]
+    },
+    "rts: kernel terminated for reason <*>": {
+      "hist": [
+        {},
+        {
+          "1": 2,
+          "10": 4,
+          "11": 10,
+          "12": 32,
+          "13": 3,
+          "14": 7,
+          "15": 4,
+          "16": 5,
+          "17": 7,
+          "18": 3,
+          "19": 11,
+          "2": 4,
+          "20": 702,
+          "3": 5,
+          "4": 4,
+          "5": 3,
+          "6": 5,
+          "7": 6,
+          "8": 3,
+          "9": 4
+        }
+      ],
+      "lines": [0, 15421],
+      "windows": [0, 824]
+    },
+    "shutdown complete": {
+      "hist": [
+        { "1": 17, "2": 1, "20": 2 },
+        { "1": 11, "2": 1 }
+      ],
+      "lines": [72, 0],
+      "windows": [20, 12]
+    },
+    "size of DDR we are caching...............<*> (<*>)": {
+      "hist": [{ "1": 32 }, {}],
+      "lines": [32, 0],
+      "windows": [32, 0]
+    },
+    "size of scratchpad portion of L3.........<*> (<*>)": {
+      "hist": [{ "1": 34 }, {}],
+      "lines": [34, 0],
+      "windows": [34, 0]
+    },
+    "special purpose registers:": {
+      "hist": [
+        {
+          "1": 19,
+          "10": 109,
+          "11": 30,
+          "2": 1,
+          "20": 2,
+          "3": 1,
+          "4": 1,
+          "8": 1,
+          "9": 11
+        },
+        { "1": 52, "2": 1 }
+      ],
+      "lines": [1649, 0],
+      "windows": [175, 53]
+    },
+    "start flushing...........................<*>": {
+      "hist": [{ "1": 35 }, {}],
+      "lines": [35, 0],
+      "windows": [35, 0]
+    },
+    "start initialization.....................<*>": {
+      "hist": [{ "1": 33 }, {}],
+      "lines": [33, 0],
+      "windows": [33, 0]
+    },
+    "start prefetching........................<*>": {
+      "hist": [{ "1": 35 }, {}],
+      "lines": [35, 0],
+      "windows": [35, 0]
+    },
+    "start retagging..........................<*>": {
+      "hist": [{ "1": 34 }, {}],
+      "lines": [34, 0],
+      "windows": [34, 0]
+    },
+    "state machine....................................<*>": {
+      "hist": [{ "1": 11 }, { "1": 14 }],
+      "lines": [25, 0],
+      "windows": [11, 14]
+    },
+    "store operation.............................<*>": {
+      "hist": [
+        {
+          "1": 6,
+          "10": 299,
+          "11": 48,
+          "12": 2,
+          "13": 1,
+          "15": 1,
+          "16": 3,
+          "2": 1,
+          "20": 124,
+          "5": 1,
+          "6": 2,
+          "7": 1,
+          "8": 4,
+          "9": 57
+        },
+        { "1": 3 }
+      ],
+      "lines": [6678, 0],
+      "windows": [550, 3]
+    },
+    "summary...........................<*>": {
+      "hist": [
+        { "1": 46, "5": 1 },
+        { "1": 78, "2": 1 }
+      ],
+      "lines": [131, 0],
+      "windows": [47, 79]
+    },
+    "suppressing further interrupts of same type": {
+      "hist": [
+        {
+          "1": 135,
+          "10": 268,
+          "11": 25,
+          "12": 8,
+          "13": 7,
+          "14": 3,
+          "15": 1,
+          "17": 1,
+          "18": 2,
+          "19": 3,
+          "2": 65,
+          "20": 6,
+          "3": 40,
+          "4": 28,
+          "5": 21,
+          "6": 15,
+          "7": 10,
+          "8": 28,
+          "9": 57
+        },
+        {
+          "1": 12,
+          "10": 1,
+          "11": 1,
+          "14": 1,
+          "2": 7,
+          "3": 4,
+          "4": 1,
+          "5": 2,
+          "6": 2,
+          "8": 1,
+          "9": 2
+        }
+      ],
+      "lines": [5053, 0],
+      "windows": [723, 34]
+    },
+    "symbol................<*>": {
+      "hist": [{ "1": 13 }, { "1": 11 }],
+      "lines": [24, 0],
+      "windows": [13, 11]
+    },
+    "this link card is not fully functional": {
+      "hist": [{ "1": 12, "2": 1 }, {}],
+      "lines": [14, 0],
+      "windows": [13, 0]
+    },
+    "tlb error.........................<*>": {
+      "hist": [{ "1": 97, "2": 1, "6": 1 }, { "1": 72 }],
+      "lines": [177, 0],
+      "windows": [99, 72]
+    },
+    "total of <*> ddr error(s) detected and corrected": {
+      "hist": [
+        {
+          "1": 1466,
+          "10": 63,
+          "11": 31,
+          "12": 20,
+          "13": 11,
+          "14": 3,
+          "16": 1,
+          "18": 1,
+          "2": 1103,
+          "3": 860,
+          "4": 725,
+          "5": 554,
+          "6": 373,
+          "7": 207,
+          "8": 131,
+          "9": 101
+        },
+        { "1": 62, "2": 42, "3": 25, "4": 12, "5": 12, "6": 4, "7": 1 }
+      ],
+      "lines": [19356, 0],
+      "windows": [5650, 158]
+    },
+    "total of <*> ddr error(s) detected and corrected over <*> seconds": {
+      "hist": [
+        {
+          "1": 368,
+          "10": 135,
+          "2": 260,
+          "3": 215,
+          "4": 148,
+          "5": 117,
+          "6": 66,
+          "7": 81,
+          "8": 102,
+          "9": 126
+        },
+        { "1": 48, "2": 14, "3": 11, "4": 9, "5": 2, "6": 7, "7": 3 }
+      ],
+      "lines": [7191, 0],
+      "windows": [1618, 94]
+    },
+    "turn on hidden refreshes.................<*>": {
+      "hist": [{ "1": 37 }, {}],
+      "lines": [37, 0],
+      "windows": [37, 0]
+    },
+    "uncorrectable error detected in EDRAM bank <*>...<*>": {
+      "hist": [
+        { "1": 1, "2": 20 },
+        { "1": 1, "2": 8 }
+      ],
+      "lines": [58, 0],
+      "windows": [21, 9]
+    },
+    "uncorrectable error detected in directory <*>....<*>": {
+      "hist": [
+        { "1": 2, "2": 25 },
+        { "1": 1, "2": 5 }
+      ],
+      "lines": [63, 0],
+      "windows": [27, 6]
+    },
+    "uncorrectable error detected in external DDR...<*>": {
+      "hist": [{ "1": 15 }, { "1": 15 }],
+      "lines": [30, 0],
+      "windows": [15, 15]
+    },
+    "underflow exception......................<*>": {
+      "hist": [{ "1": 49 }, {}],
+      "lines": [49, 0],
+      "windows": [49, 0]
+    },
+    "wait state enable.................<*>": {
+      "hist": [
+        {
+          "1": 149,
+          "10": 188,
+          "11": 31,
+          "12": 1,
+          "2": 2,
+          "20": 103,
+          "4": 3,
+          "5": 2,
+          "6": 1,
+          "8": 3,
+          "9": 39
+        },
+        { "1": 47, "2": 1 }
+      ],
+      "lines": [4898, 0],
+      "windows": [522, 48]
+    },
+    "write buffer commit threshold............<*>": {
+      "hist": [{ "1": 32 }, {}],
+      "lines": [32, 0],
+      "windows": [32, 0]
+    },
+    "x=<*>": { "hist": [{ "2": 1 }, {}], "lines": [2, 0], "windows": [1, 0] }
+  },
+  "windows": { "abnormal": 12321, "normal": 148653 }
+}

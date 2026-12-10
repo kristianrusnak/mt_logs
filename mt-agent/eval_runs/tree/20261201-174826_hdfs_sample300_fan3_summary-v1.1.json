@@ -1,0 +1,44 @@
+{
+  "root_id": "13af3d5aa2e04af7",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.1@mimo-2.6-flash",
+  "windows": 300,
+  "levels": 6,
+  "parents": 150,
+  "leaf": {
+    "accuracy": 0.9767,
+    "abnormal_recall": 1.0,
+    "abnormal_precision": 0.9554,
+    "confusion": {
+      "tp": 150,
+      "fp": 7,
+      "fn": 0,
+      "tn": 143
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 157,
+    "predicted_abnormal_leaves": 157,
+    "gold_abnormal": 150,
+    "explanation_chars": 740
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "overclaiming_parents": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 600,
+    "2": 626,
+    "3": 676,
+    "4": 661,
+    "5": 806,
+    "6": 740
+  },
+  "top_explanation": "157 of 300 sequences are abnormal, driven mainly by block-deletion failures where BlockInfo is missing from the volumeMap, by re-replication requests pushing blocks to extra datanodes, and by write-path faults such as empty packets and connection resets, with orphan-block and hardware events making up the rest. Child 1 holds 126 of the abnormal sequences across 243 and child 2 holds 31 across 57, so the volumeMap deletion wording and the re-replication and empty-packet faults recur in both children, with no timing given to order their onset. These abnormal sequences report real replication, block-integrity and connection faults that the routine allocate-register-store-delete traffic in the 143 normal sequences does not cancel out.",
+  "dataset": "hdfs",
+  "scope": "sample=300",
+  "fan_in": 3,
+  "created_at": "2026-12-01T19:18:03+00:00"
+}

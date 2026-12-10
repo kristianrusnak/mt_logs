@@ -1,0 +1,50 @@
+{
+  "bgl": {
+    "full": {
+      "total": 231563,
+      "abnormal": 18737,
+      "unique_sequences": 37421,
+      "largest_cluster_records": 83405,
+      "distinct_templates": 320
+    },
+    "production": {
+      "total": 2000,
+      "abnormal": 1000,
+      "unique_sequences": 1952,
+      "largest_cluster_records": 3,
+      "distinct_templates": 272
+    }
+  },
+  "hdfs": {
+    "full": {
+      "total": 575061,
+      "abnormal": 16838,
+      "unique_sequences": 17627,
+      "largest_cluster_records": 94972,
+      "distinct_templates": 46
+    },
+    "production": {
+      "total": 2000,
+      "abnormal": 1000,
+      "unique_sequences": 1901,
+      "largest_cluster_records": 3,
+      "distinct_templates": 41
+    }
+  },
+  "thunderbird": {
+    "full": {
+      "total": 830087,
+      "abnormal": 422,
+      "unique_sequences": 654192,
+      "largest_cluster_records": 13109,
+      "distinct_templates": 1241
+    },
+    "production": {
+      "total": 2000,
+      "abnormal": 287,
+      "unique_sequences": 1999,
+      "largest_cluster_records": 2,
+      "distinct_templates": 569
+    }
+  }
+}

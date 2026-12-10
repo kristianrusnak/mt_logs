@@ -22,8 +22,10 @@ These principles represent our **aspirational targets** rather than guaranteed o
 is to design the agentic system in a way that incorporates as many of these properties as
 feasibly possible, to the best of our ability within the scope of the thesis.
 
-The system will be evaluated and trained on publicly available log datasets and assessed using
-both classification metrics and explanation quality benchmarks.
+The system is built and evaluated on three publicly available log datasets (HDFS, BGL and
+Thunderbird from LogHub) and assessed using both classification metrics and explanation quality
+benchmarks. It needs no training: a prompted, tool-using agent classifies each log sequence and
+writes a three-sentence explanation.
 
 ## Goal
 
@@ -32,43 +34,76 @@ Deliver a **runnable, user-friendly agentic AI framework** for log anomaly detec
 and **accessible** with minimal to no fine-tuning required — to the best of our
 ability within the scope of this thesis.
 
+## Results so far
+
+| | BGL | HDFS | Thunderbird |
+|---|---:|---:|---:|
+| Accuracy of the first baseline (single call, no tools) | 0.83 | 0.47 | 0.39 |
+| **Accuracy of the final agent on the holdout** (500 sequences per dataset) | **0.988** | **0.982** | **0.998** |
+
+- Explanation dataset: 6000 production sequences (2000 per dataset) with LLM-written explanations, all judged by a second
+  LLM that was validated against 210 human-reviewed sequences. 79.7% of the explanations pass all five criteria
+  (BGL 97.0%, Thunderbird 92.8%, HDFS 49.4%).
+- Agent: five prompt/agent versions (v0 to v1.2), a `template_stats` tool that looks up how often a log line occurs in
+  normal and abnormal reference data, and a summary tree that rolls many verdicts up into one overview.
+- Thesis: the dataset chapter and parts of the implementation chapter are written; background, evaluation and
+  conclusion are still to do (see [Planned tasks](#planned-tasks)).
+
 ## Documents
 
 | Document | Link |
 |---|---|
-| 📄 Thesis (in progress) | [main.pdf](https://github.com/kristianrusnak/mt_logs/blob/main/master_thesis/main.pdf) |
-| 📊 Presentation | [presentation.pdf](https://github.com/kristianrusnak/mt_logs/blob/main/presentation.pdf) |
+| 📄 Thesis (in progress, 61 pages) | [thesis.pdf](thesis.pdf) |
+| 📊 Presentation (December demo) | [presentation.pdf](presentation.pdf) |
+| 🗂️ Explanation dataset and LLM judge (copy of `mt-dataset`) | [mt-dataset/](mt-dataset) |
+| 🤖 Agent, evaluation and summary tree (copy of `mt-agent`) | [mt-agent/](mt-agent) |
+
+The two copies are snapshots of the working repositories as of 2026-12-10, without virtual environments, `.env` files
+and editor/assistant configuration.
 
 ## Task Calendar
+
+The calendar starts on Monday **22 Jun 2026**, the week `mt-dataset` was started, and runs week by week.
 
 ### ✅ Completed Tasks
 
 | Week | Dates | Task |
 |------|-------|------|
-| Week 1 | Feb 16 – Feb 22 | Literature search — surveying existing research on log anomaly detection using LLMs and agentic AI approaches |
-| Week 2 | Feb 23 – Mar 1 | Selection of top 5 most relevant papers based on recency, methodology, and applicability |
-| Week 3 | Mar 2 – Mar 8 | In-depth reading and analysis of selected papers |
-| Week 4 | Mar 9 – Mar 15 | In-depth reading and analysis of selected papers (continued) |
-| Week 5 | Mar 16 – Mar 22 | Design decisions for the first prototype — selecting frameworks, models, and datasets based on findings from the papers |
-| Week 6 | Mar 23 – Mar 29 | Implementation of the first prototype — a two-node agentic AI pipeline accepting log sequences and producing anomaly classification and cause explanation |
-| Week 7 | Mar 30 – Apr 5 | Implementation of the first prototype (continued) and initial testing |
-| Week 8 | Apr 6 – Apr 12 | Designing evaluation methodology — defining metrics for classification correctness and explanation quality |
-| Week 9 | Apr 13 – Apr 19 | Running initial benchmarks on the prototype using HDFS, BGL, and Thunderbird datasets |
-| Week 10 | Apr 20 – Apr 26 | Analysis of benchmark results and investigation of data scarcity problem — exploring data augmentation strategies |
-| Week 11 | Apr 27 – May 3 | Design and implementation of LLM-based few-shot synthetic data augmentation script |
-| Week 12 | May 4 – May 11 | Testing and validation of the data augmentation pipeline |
-| Week 13 | May 12 – May 18 | Preparation of final seminar presentation, drafting initial structure of the thesis paper |
+| Week 1 | Jun 22 – Jun 28 | **`mt-dataset` started**: structure and base seeds for BGL, HDFS and Thunderbird, metadata and output-splitting scripts, JSON helpers, log windowizer and parsing of raw BGL sequences |
+| Week 2 | Jun 29 – Jul 5 | Scripts that build fixed-window datasets from raw and structured logs; first explanations written with an LLM for Thunderbird; first human-review script and reviewed Thunderbird set |
+| Week 3 | Jul 6 – Jul 12 | First LLM-as-judge script (Thunderbird) |
+| Week 4 | Jul 13 – Jul 19 | Comparison of the judge verdicts with the human review; first disagreements collected |
+| Week 5 | Jul 20 – Jul 26 | Plan for validating the judge: what to measure and which gold set is needed |
+| Week 6 | Jul 27 – Aug 2 | Validation plan for the LLM judge written down; evaluation extended to BGL and HDFS |
+| Week 7 | Aug 3 – Aug 9 | New explanation-creation prompt; sampling rewritten as deduplicated gold and production draws with an id ledger; human review scored on a five-criterion binary vector; BGL supplemental gold stratum and pilot review findings |
+| Week 8 | Aug 10 – Aug 16 | Human review of the BGL gold explanations |
+| Week 9 | Aug 17 – Aug 23 | Human review of the BGL gold explanations (continued); review rules written down |
+| Week 10 | Aug 24 – Aug 30 | Generation of HDFS gold explanations |
+| Week 11 | Aug 31 – Sep 6 | Human review of the HDFS gold explanations |
+| Week 12 | Sep 7 – Sep 13 | Human review of the HDFS gold explanations (continued) |
+| Week 13 | Sep 14 – Sep 20 | Generation and review of the Thunderbird gold explanations |
+| Week 14 | Sep 21 – Sep 27 | Merging the reviewed sets into one 210-sequence gold pool |
+| Week 15 | Sep 28 – Oct 4 | Design of the judge-configuration search (model, prompt, effort, temperature) |
+| Week 16 | Oct 5 – Oct 11 | Gold pool and search scaffolding, genetic-algorithm and random-search baselines scored with Youden's J, first test run and grid search results |
+| Week 17 | Oct 12 – Oct 18 | Relabeled gold with a rule for ambiguous causes; DeepSeek judge prompts v2 and v3; 2/3–1/3 search/held-out split of the gold set; grid search run 1 write-up |
+| Week 18 | Oct 19 – Oct 25 | Judge prompt refinement v3 to v7; two label rules applied to the gold set (`final_gold.json`) |
+| Week 19 | Oct 26 – Nov 1 | `deepseek_v7` chosen as the final judge; production sets drawn (BGL, HDFS, Thunderbird); explanations generated for all 6000 sequences; judge cost estimate and run guide; judge validation results |
+| Week 20 | Nov 2 – Nov 8 | Production judging finished and the results report written (79.7% of explanations pass all five criteria) |
+| Week 21 | Nov 9 – Nov 15 | **`mt-agent` started**: scaffold, agent v0, frozen dev/holdout splits, accuracy eval, first baseline (0.83 / 0.47 / 0.39); agent v0.1 with dataset notes; cross-model comparison; first full-dev run |
+| Week 22 | Nov 16 – Nov 22 | Agent v0.2 (explanation before label), `template_stats` tool, tool-calling agent v1.0, v1.1 and v1.2, explanation judge for agent output, **single holdout run** |
+| Week 23 | Nov 23 – Nov 29 | Agent progress report; thesis repository created with chapter template and writing rules; thesis chapter 3 (dataset) drafted; summary tree built (store, builder, `open_node`, CLI) |
+| Week 24 | Nov 30 – Dec 6 | Summary tree run with a real model (smoke test, scale runs on BGL, Thunderbird and HDFS, summary prompt v1.1); thesis sections 3.4 to 3.6 (explanation generation, LLM judge, production set), abstracts |
+| Week 25 | Dec 7 – Dec 13 *(current)* | First presentation and demo; measurement scripts and figures for the dataset chapter; thesis chapter 4 (pipeline design, summary tree); formatting and rebuilt `thesis.pdf` |
 
 ### 🗓️ Planned Tasks
 
 | # | Task |
 |---|------|
-| 1 | Augment datasets using the implemented script and establish a validation strategy to ensure quality and correctness of augmented data |
-| 2 | Explore and implement an alternative augmentation approach: extracting abnormal log messages from anomalous sequences and injecting them into normal sequences to create synthetic anomalies with known root causes |
-| 3 | Extend the prototype to support tool use within the agentic AI framework |
-| 4 | Design and implement dedicated tools for the agentic AI (e.g. log parsers, retrieval tools, classification backends) |
-| 5 | Set up and run one of the LLM-based log anomaly detection frameworks identified in the literature review (e.g. LogLLM) |
-| 6 | Integrate the selected detection framework as a tool within the agentic AI pipeline and evaluate the combined system |
+| 1 | Write the remaining thesis chapters: background, evaluation (methodology, benchmark results, comparison with existing solutions), result interpretation and conclusion |
+| 2 | Complete the implementation chapter: model selection, tool design, prompt and agent iterations |
+| 3 | Improve explanation quality: counts, timing and event order are the weak points found by the judge |
+| 4 | Optional: run one of the published LLM-based detectors (e.g. LogLLM) for the comparison with existing solutions |
+| 5 | Final read-through, supervisor feedback and submission |
 
 ## Links & Resources
 
@@ -86,15 +121,19 @@ ability within the scope of this thesis.
 |----------|-------------|
 | [LogHub](https://github.com/logpai/loghub) | Collection of publicly available log datasets (HDFS, BGL, Thunderbird, etc.) |
 | [LLM-LADE Seed Data](https://github.com/sleep-zzw-bot/LLM-LADE/tree/master/seed_data) | Annotated log sequences from LogHub labeled by LLM-LADE |
+| [mt-dataset/dataset_short](mt-dataset/dataset_short) | The explanation dataset: gold sets, production sets, judge verdicts |
 
 ### 💻 Implementation
 | Resource | Description |
 |----------|-------------|
-| [Agentic AI Prototype](https://github.com/kristianrusnak/mt_logs/blob/main/agentic_ai/code/v1/agentic.py) | Source code of the first agentic AI pipeline prototype |
-| [Benchmarking Code](https://github.com/kristianrusnak/mt_logs/tree/main/agentic_ai/benchmarks) | Scripts used to evaluate the prototype against log datasets |
-| [Data Augmentation](https://github.com/kristianrusnak/mt_logs/tree/main/datasets/augmentation) | LLM-based few-shot synthetic data augmentation pipeline |
+| [mt-dataset](mt-dataset) | Pipeline for the explanation dataset: windowing, sampling, explanation generation, LLM judge and its validation ([docs](mt-dataset/docs)) |
+| [mt-agent](mt-agent) | The agent: prompts, `template_stats` tool, summary tree, evaluation harness and tests ([docs](mt-agent/docs)) |
 
 ### 📊 Results
 | Resource | Description |
 |----------|-------------|
-| [Prototype v1 Evaluation Results](https://github.com/kristianrusnak/mt_logs/tree/main/agentic_ai/prototype/v1) | Benchmark results from the first prototype evaluation — each dataset has its own subfolder |
+| [Agent results and decisions](mt-agent/docs/plan.md) | Every dev and holdout result for agent v0 to v1.2, with the reasoning behind each version |
+| [Evaluation runs](mt-agent/eval_runs) | Per-sequence agent outputs and judge runs |
+| [Production judge report](mt-dataset/docs/production_judge_report.md) | Judge verdicts for the 6000 production explanations |
+| [Judge grid search](mt-dataset/docs/llm_judge_grid_search_run1.md) | Search for the judge configuration and prompt |
+| [Prototype v1 results](agentic_ai/prototype/v1) | Benchmark results of the first prototype, one folder per dataset |

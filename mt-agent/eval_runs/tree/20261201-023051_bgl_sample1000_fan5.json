@@ -1,0 +1,42 @@
+{
+  "root_id": "ebb392d82d9d8ba7",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.0@mimo-2.6-flash",
+  "windows": 1000,
+  "levels": 5,
+  "parents": 251,
+  "leaf": {
+    "accuracy": 0.993,
+    "abnormal_recall": 1.0,
+    "abnormal_precision": 0.9863,
+    "confusion": {
+      "tp": 505,
+      "fp": 7,
+      "fn": 0,
+      "tn": 488
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 512,
+    "predicted_abnormal_leaves": 512,
+    "gold_abnormal": 505,
+    "explanation_chars": 1047
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 912,
+    "2": 1117,
+    "3": 1233,
+    "4": 1104,
+    "5": 1047
+  },
+  "top_explanation": "The run shows genuine uncorrected faults across all 1000 BGL log sequences, including kernel fatal machine checks and TLB/data-storage interrupts, rts and kernel panics, severed ciod/CioStream socket links, Lustre mount failures, uncorrected memory errors, torus link training failures and chdir I/O errors, all interleaved with routine INFO and corrected-error traffic. Both children are abnormal: child 1 summarizes 625 sequences with 311 abnormal across its five sub-children, and child 2 summarizes the remaining 375 sequences with 201 abnormal across its three sub-children, so the same connection-loss, panic and hardware-fault families recur and spread through the entire run rather than appearing once and stopping. A normal verdict would not fit because every abnormal sequence in both children reports an event that halted execution, terminated the kernel or lost a connection, and none of the benign background lines\u2014corrected ddr/torus messages, zero-count RAS INFO entries or informational state dumps\u2014accounts for those fatal events.",
+  "dataset": "bgl",
+  "scope": "sample=1000",
+  "fan_in": 5,
+  "created_at": "2026-12-01T02:43:31+00:00"
+}

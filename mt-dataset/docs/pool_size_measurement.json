@@ -1,0 +1,17 @@
+{
+  "bgl": {
+    "k": 3,
+    "pool_normal": 39192,
+    "pool_abnormal": 2992
+  },
+  "hdfs": {
+    "k": 3,
+    "pool_normal": 24500,
+    "pool_abnormal": 4817
+  },
+  "thunderbird": {
+    "k": 3,
+    "pool_normal": 691417,
+    "pool_abnormal": 422
+  }
+}

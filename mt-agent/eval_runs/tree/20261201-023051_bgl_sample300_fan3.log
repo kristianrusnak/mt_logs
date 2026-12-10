@@ -1,0 +1,26 @@
+2026-12-01T02:43:33+00:00  bgl/dev: scope=sample=300 fan_in=3 agent=agent-v1.2@mimo-2.6-flash summarizer=summary-v1.0@mimo-2.6-flash
+2026-12-01T02:43:33+00:00  plan: 300 windows (300 cached, 0 to judge), 150 parents (150 to summarize): at least 150 LLM calls
+2026-12-01T02:43:33+00:00  progress 0% (0/150 calls, 0s elapsed)
+2026-12-01T02:43:33+00:00  building the tree over 300 windows, 3 children per parent
+2026-12-01T02:43:41+00:00  progress 5% (8/150 calls, 7s elapsed, eta ~2m16s)
+2026-12-01T02:43:44+00:00  progress 10% (15/150 calls, 11s elapsed, eta ~1m42s)
+2026-12-01T02:43:49+00:00  progress 15% (23/150 calls, 15s elapsed, eta ~1m25s)
+2026-12-01T02:43:52+00:00  progress 20% (30/150 calls, 19s elapsed, eta ~1m16s)
+2026-12-01T02:43:57+00:00  progress 25% (38/150 calls, 23s elapsed, eta ~1m10s)
+2026-12-01T02:44:00+00:00  progress 30% (45/150 calls, 26s elapsed, eta ~1m02s)
+2026-12-01T02:44:03+00:00  progress 35% (53/150 calls, 30s elapsed, eta ~55s)
+2026-12-01T02:44:07+00:00  progress 40% (60/150 calls, 34s elapsed, eta ~51s)
+2026-12-01T02:44:11+00:00  progress 45% (68/150 calls, 37s elapsed, eta ~45s)
+2026-12-01T02:44:15+00:00  progress 50% (75/150 calls, 41s elapsed, eta ~41s)
+2026-12-01T02:44:18+00:00  progress 55% (83/150 calls, 45s elapsed, eta ~36s)
+2026-12-01T02:44:22+00:00  progress 60% (90/150 calls, 49s elapsed, eta ~32s)
+2026-12-01T02:44:26+00:00  progress 65% (98/150 calls, 52s elapsed, eta ~27s)
+2026-12-01T02:44:30+00:00  progress 70% (105/150 calls, 57s elapsed, eta ~24s)
+2026-12-01T02:44:34+00:00  progress 75% (113/150 calls, 1m01s elapsed, eta ~20s)
+2026-12-01T02:44:39+00:00  progress 80% (120/150 calls, 1m05s elapsed, eta ~16s)
+2026-12-01T02:44:43+00:00  progress 85% (128/150 calls, 1m10s elapsed, eta ~12s)
+2026-12-01T02:45:49+00:00  progress 90% (135/150 calls, 2m16s elapsed, eta ~15s)
+2026-12-01T02:45:53+00:00  progress 95% (143/150 calls, 2m19s elapsed, eta ~6s)
+2026-12-01T02:46:01+00:00  progress 100% (150/150 calls, 2m28s elapsed, eta ~0s)
+2026-12-01T02:46:01+00:00  done: 300 windows (152 abnormal), 150 new parents, top 2c0439775f62d4a3 ABNORMAL, db sqlite:///eval_runs/tree/scale.db
+check bgl sample=300 fan_in=3: 300 windows, 6 levels, leaf accuracy 0.9967, abnormal 152 in the tree vs 151 gold, top ABNORMAL, 0 problems (0 contradictions, 0 count mismatches, 0 stubs)

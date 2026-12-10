@@ -1,0 +1,8 @@
+2026-12-01T17:34:48+00:00  bgl/dev: scope=sample=100 fan_in=3 agent=agent-v1.2@mimo-2.6-flash summarizer=summary-v1.1@mimo-2.6-flash
+2026-12-01T17:34:48+00:00  plan: 100 windows (100 cached, 0 to judge), 50 parents (2 to summarize): at least 2 LLM calls
+2026-12-01T17:34:48+00:00  progress 0% (0/2 calls, 0s elapsed)
+2026-12-01T17:34:48+00:00  building the tree over 100 windows, 3 children per parent
+2026-12-01T17:34:54+00:00  progress 50% (1/2 calls, 6s elapsed, eta ~6s)
+2026-12-01T17:34:56+00:00  progress 100% (2/2 calls, 8s elapsed, eta ~0s)
+2026-12-01T17:34:56+00:00  done: 100 windows (49 abnormal), 2 new parents, top 5e7727e2967b5698 ABNORMAL, db sqlite:///eval_runs/tree/scale.db
+check bgl sample=100 fan_in=3: 100 windows, 5 levels, leaf accuracy 1.0, abnormal 49 in the tree vs 49 gold, top ABNORMAL, 0 problems (0 contradictions, 0 count mismatches, 0 stubs, 0 overclaims)

@@ -1,0 +1,43 @@
+{
+  "root_id": "d342a6628dfecfb7",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.1@mimo-2.6-flash",
+  "windows": 1000,
+  "levels": 5,
+  "parents": 251,
+  "leaf": {
+    "accuracy": 0.993,
+    "abnormal_recall": 1.0,
+    "abnormal_precision": 0.9863,
+    "confusion": {
+      "tp": 505,
+      "fp": 7,
+      "fn": 0,
+      "tn": 488
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 512,
+    "predicted_abnormal_leaves": 512,
+    "gold_abnormal": 505,
+    "explanation_chars": 657
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "overclaiming_parents": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 633,
+    "2": 669,
+    "3": 714,
+    "4": 732,
+    "5": 657
+  },
+  "top_explanation": "512 of 1000 sequences are abnormal, driven mainly by severed ciod/CioStream socket links and connection resets, execution-stopping rts and kernel panics with machine-check and TLB interrupts, plus Lustre mount failures and other connection and hardware faults. Child 1 holds 311 of the abnormal sequences and child 2 holds 201, and the severed-link, panic and hardware-interrupt faults recur in both children with no ordering showing any of them starting, spreading or stopping. These sequences report real crashes, lost connections and hardware faults that the routine INFO counters, corrected-error lines and startup traffic around them do not cancel out.",
+  "dataset": "bgl",
+  "scope": "sample=1000",
+  "fan_in": 5,
+  "created_at": "2026-12-01T17:31:47+00:00"
+}

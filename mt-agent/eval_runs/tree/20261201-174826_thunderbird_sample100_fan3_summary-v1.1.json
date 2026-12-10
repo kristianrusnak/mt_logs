@@ -1,0 +1,43 @@
+{
+  "root_id": "51779d47741856ff",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.1@mimo-2.6-flash",
+  "windows": 100,
+  "levels": 5,
+  "parents": 50,
+  "leaf": {
+    "accuracy": 1.0,
+    "abnormal_recall": 1.0,
+    "abnormal_precision": 1.0,
+    "confusion": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "tn": 91
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 9,
+    "predicted_abnormal_leaves": 9,
+    "gold_abnormal": 9,
+    "explanation_chars": 762
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "overclaiming_parents": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 662,
+    "2": 664,
+    "3": 630,
+    "4": 646,
+    "5": 762
+  },
+  "top_explanation": "9 of 100 sequences are abnormal, driven mainly by EXT3 journal aborts on sda5 (one forcing a read-only remount after I/O errors) and kernel I/O rejections to an offline SCSI device, plus one memory fault flagging critical status on DIMM3_B; other connection and hardware faults account for little. Child 1 holds all 9 abnormal sequences, split evenly at 3 each across its three sub-children, so the sda5 journal abort recurs on different hosts while the DIMM3_B fault appears only in its third sub-child, with no ordering evidence of spreading or stopping; child 2's 19 sequences are all normal. The abnormal sequences report real filesystem and hardware faults that the routine cron, boot, monitoring, InfiniBand and SSH traffic around them does not cancel out.",
+  "dataset": "thunderbird",
+  "scope": "sample=100",
+  "fan_in": 3,
+  "created_at": "2026-12-01T18:28:15+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "root_id": "5e7727e2967b5698",
+  "agent": "agent-v1.2@mimo-2.6-flash",
+  "summarizer": "summary-v1.1@mimo-2.6-flash",
+  "windows": 100,
+  "levels": 5,
+  "parents": 50,
+  "leaf": {
+    "accuracy": 1.0,
+    "abnormal_recall": 1.0,
+    "abnormal_precision": 1.0,
+    "confusion": {
+      "tp": 49,
+      "fp": 0,
+      "fn": 0,
+      "tn": 51
+    },
+    "unknown_gold": 0
+  },
+  "top": {
+    "classification": "abnormal",
+    "abnormal_count": 49,
+    "predicted_abnormal_leaves": 49,
+    "gold_abnormal": 49,
+    "explanation_chars": 619
+  },
+  "rule_contradictions": [],
+  "count_mismatches": [],
+  "overclaiming_parents": [],
+  "stub_parents": [],
+  "mean_explanation_chars_by_level": {
+    "1": 624,
+    "2": 649,
+    "3": 681,
+    "4": 590,
+    "5": 619
+  },
+  "top_explanation": "49 of 100 sequences are abnormal, driven mainly by ciod \"Link has been severed\" socket losses and RAS KERNEL FATAL hardware faults such as data TLB errors and rts panics, with Lustre mount failures and other connection and hardware faults accounting for the rest. Child 1 holds 40 of the abnormal sequences and child 2 holds the other 9; the severed-link fault recurs across child 1's inner children while the hardware faults appear in both top-level children. The abnormal sequences report real lost connections and hardware faults that the routine INFO, corrected-error and status lines around them do not cancel out.",
+  "dataset": "bgl",
+  "scope": "sample=100",
+  "fan_in": 3,
+  "created_at": "2026-12-01T17:34:56+00:00"
+}

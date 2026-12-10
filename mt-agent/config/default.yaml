@@ -1,0 +1,53 @@
+# Models are called through the LiteLLM proxy (LITELLM_API_KEY / LITELLM_API_BASE in .env).
+models:
+  agent: mimo-2.6-flash
+  summarizer: mimo-2.6-flash
+
+llm:
+  temperature: 0          # classification should not be random; dropped by LiteLLM if the model rejects it
+  reasoning_effort: high
+
+agent:
+  max_steps: 5            # cap on Thought -> Action -> Observation cycles
+  prompt_version: default   # `default` = newest prompt version; or a legacy name (classify-v0). Part of the eval cache key
+
+windows:                  # lines per evaluation unit; null = one whole block (HDFS)
+  bgl: 20
+  thunderbird: 20
+  hdfs: null
+
+tree:
+  fan_in: 5               # k children summarized into one parent
+  summarizer_version: summary-v1.0   # summarizer prompt (src/mt_agent/tree/summary_versions.py); summary-v1.1 is the candidate
+
+summary:
+  confirm_above_windows: 200   # show estimated LLM calls and ask before running bigger scopes
+  max_workers: 8
+
+store:
+  url: sqlite:///mt_agent.db   # any SQLAlchemy-style URL later (remote SQL)
+
+eval:
+  datasets:               # pool per dataset (relative to the repo root)
+    bgl: ../mt-dataset/dataset_short/bgl/production_judged.json
+    thunderbird: ../mt-dataset/dataset_short/thunderbird/production_judged.json
+    hdfs: ../mt-dataset/dataset_short/hdfs/production_judged.json
+  splits_dir: splits      # frozen dev/holdout manifests, one per dataset
+  holdout_fraction: 0.25
+  split_seed: 0
+  results_dir: eval_runs  # per-run JSONL results and the per-window cache
+
+reference:                # reference pool behind the template_stats tool; never contains dev/holdout or any already-used window
+  datasets:
+    bgl:
+      pool: ../mt-dataset/dataset_short/bgl/full_not_explained.json
+      used_ids: ../mt-dataset/dataset_short/bgl/used_ids.json
+    thunderbird:
+      pool: ../mt-dataset/dataset_short/thunderbird/full_not_explained.json
+      used_ids: ../mt-dataset/dataset_short/thunderbird/used_ids.json
+    hdfs:
+      pool: ../mt-dataset/dataset_short/hdfs/full_not_explained.json
+      used_ids: ../mt-dataset/dataset_short/hdfs/used_ids.json
+  index_dir: reference    # built by `python -m mt_agent.reference.build`
+  fraction: 0.7           # share of the unused windows (picked by id hash, so both classes alike) that feed the index; the rest stays reserved for growing dev/holdout
+  seed: 0
